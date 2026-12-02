@@ -1,0 +1,1459 @@
+"time","_geo","geo","type_vio","_type_vio","sex_vic","_sex_vic","unit","_unit","value","_flag"
+2014,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"AT","Austria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"AT","Austria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2015,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2016,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2017,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2018,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2019,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2020,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2021,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2022,"AT","Austria","Domestic rape","DR","Female","F","Number","NR",,
+2014,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2015,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2016,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2017,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2018,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2019,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2020,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2021,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2022,"AT","Austria","Domestic rape","DR","Total","T","Number","NR",,
+2014,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1061,
+2015,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1045,
+2016,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1123,
+2017,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1388,
+2018,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1596,
+2019,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1596,
+2020,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1579,
+2021,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1715,
+2022,"AT","Austria","Any rape","ANY_R","Female","F","Number","NR",1951,
+2014,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1202,
+2015,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1159,
+2016,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1283,
+2017,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1543,
+2018,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1790,
+2019,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1760,
+2020,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1765,
+2021,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",1895,
+2022,"AT","Austria","Any rape","ANY_R","Total","T","Number","NR",2142,
+2014,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"BE","Belgium","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",74,"d"
+2015,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",72,"d"
+2016,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",77,"d"
+2017,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",90,"d"
+2018,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",85,"d"
+2019,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",105,"d"
+2020,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",92,"d"
+2021,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",80,"d"
+2022,"BE","Belgium","Intimate partner rape","IPR","Total","T","Number","NR",80,"d"
+2014,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2015,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2016,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2017,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2018,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2019,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2020,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2021,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2022,"BE","Belgium","Domestic rape","DR","Female","F","Number","NR",,
+2014,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",127,"d"
+2015,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",137,"d"
+2016,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",154,"d"
+2017,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",152,"d"
+2018,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",142,"d"
+2019,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",169,"d"
+2020,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",147,"d"
+2021,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",135,"d"
+2022,"BE","Belgium","Domestic rape","DR","Total","T","Number","NR",128,"d"
+2014,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2020,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2021,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2022,"BE","Belgium","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3188,"d"
+2015,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3231,"d"
+2016,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3442,"d"
+2017,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3727,"d"
+2018,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3867,"d"
+2019,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",4221,"d"
+2020,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",3929,"d"
+2021,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",4442,"d"
+2022,"BE","Belgium","Any rape","ANY_R","Total","T","Number","NR",4302,"d"
+2014,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"BG","Bulgaria","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"BG","Bulgaria","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2015,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2016,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2017,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2018,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2019,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2020,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2021,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2022,"BG","Bulgaria","Domestic rape","DR","Female","F","Number","NR",,
+2014,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2015,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2016,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2017,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2018,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2019,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2020,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2021,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2022,"BG","Bulgaria","Domestic rape","DR","Total","T","Number","NR",,
+2014,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",148,"d"
+2015,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",119,"d"
+2016,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",127,"d"
+2017,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",142,"d"
+2018,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",113,"d"
+2019,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",131,"d"
+2020,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",109,"d"
+2021,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",80,"d"
+2022,"BG","Bulgaria","Any rape","ANY_R","Female","F","Number","NR",96,"d"
+2014,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",148,"d"
+2015,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",119,"d"
+2016,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",127,"d"
+2017,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",142,"d"
+2018,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",113,"d"
+2019,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",131,"d"
+2020,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",109,"d"
+2021,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",80,"d"
+2022,"BG","Bulgaria","Any rape","ANY_R","Total","T","Number","NR",96,"d"
+2014,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"CY","Cyprus","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"CY","Cyprus","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2015,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2016,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2017,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2018,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2019,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2020,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2021,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2022,"CY","Cyprus","Domestic rape","DR","Female","F","Number","NR",,
+2014,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2015,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2016,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2017,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2018,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2019,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2020,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2021,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2022,"CY","Cyprus","Domestic rape","DR","Total","T","Number","NR",,
+2014,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",28,"d"
+2019,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",16,"d"
+2020,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",27,"d"
+2021,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",54,"d"
+2022,"CY","Cyprus","Any rape","ANY_R","Female","F","Number","NR",57,"d"
+2014,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",28,"d"
+2019,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",16,"d"
+2020,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",27,"d"
+2021,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",54,"d"
+2022,"CY","Cyprus","Any rape","ANY_R","Total","T","Number","NR",57,"d"
+2014,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",77,"d"
+2020,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",69,"d"
+2021,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",57,"d"
+2022,"CZ","Czechia","Intimate partner rape","IPR","Female","F","Number","NR",59,"d"
+2014,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",77,"d"
+2020,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",69,"d"
+2021,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",57,"d"
+2022,"CZ","Czechia","Intimate partner rape","IPR","Total","T","Number","NR",59,"d"
+2014,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",,
+2015,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",,
+2016,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",,
+2017,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",,
+2018,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",,
+2019,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",89,"d"
+2020,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",107,"d"
+2021,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",95,"d"
+2022,"CZ","Czechia","Domestic rape","DR","Female","F","Number","NR",106,"d"
+2014,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",,
+2015,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",,
+2016,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",,
+2017,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",,
+2018,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",,
+2019,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",98,"d"
+2020,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",117,"d"
+2021,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",110,"d"
+2022,"CZ","Czechia","Domestic rape","DR","Total","T","Number","NR",120,"d"
+2014,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",402,"d"
+2020,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",347,"d"
+2021,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",415,"d"
+2022,"CZ","Czechia","Any rape","ANY_R","Female","F","Number","NR",455,"d"
+2014,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",446,"d"
+2020,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",377,"d"
+2021,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",455,"d"
+2022,"CZ","Czechia","Any rape","ANY_R","Total","T","Number","NR",529,"d"
+2014,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",1997,"d"
+2019,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",2075,"d"
+2020,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",2316,"d"
+2021,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",2453,"d"
+2022,"DE","Germany","Intimate partner rape","IPR","Female","F","Number","NR",2808,"d"
+2014,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",2024,"d"
+2019,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",2110,"d"
+2020,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",2353,"d"
+2021,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",2489,"d"
+2022,"DE","Germany","Intimate partner rape","IPR","Total","T","Number","NR",2852,"d"
+2014,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",,
+2015,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",,
+2016,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",,
+2017,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",,
+2018,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",2205,"d"
+2019,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",2286,"d"
+2020,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",2545,"d"
+2021,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",2685,"d"
+2022,"DE","Germany","Domestic rape","DR","Female","F","Number","NR",3063,"d"
+2014,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",,
+2015,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",,
+2016,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",,
+2017,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",,
+2018,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",2253,"d"
+2019,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",2344,"d"
+2020,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",2610,"d"
+2021,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",2762,"d"
+2022,"DE","Germany","Domestic rape","DR","Total","T","Number","NR",3146,"d"
+2014,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",7048,"d"
+2015,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",6732,"d"
+2016,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",7622,"d"
+2017,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",7831,"d"
+2018,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",8600,"d"
+2019,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",9029,"d"
+2020,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",9597,"d"
+2021,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",9797,"d"
+2022,"DE","Germany","Any rape","ANY_R","Female","F","Number","NR",11888,"d"
+2014,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",7424,"d"
+2015,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",7095,"d"
+2016,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",8102,"d"
+2017,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",8469,"d"
+2018,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",9160,"d"
+2019,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",9714,"d"
+2020,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",10284,"d"
+2021,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",10558,"d"
+2022,"DE","Germany","Any rape","ANY_R","Total","T","Number","NR",12744,"d"
+2014,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"DK","Denmark","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"DK","Denmark","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2015,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2016,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2017,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2018,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2019,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2020,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2021,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2022,"DK","Denmark","Domestic rape","DR","Female","F","Number","NR",,
+2014,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2015,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2016,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2017,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2018,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2019,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2020,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2021,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2022,"DK","Denmark","Domestic rape","DR","Total","T","Number","NR",,
+2014,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",687,
+2015,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",832,
+2016,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",1156,
+2017,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",1427,
+2018,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",1696,
+2019,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",1798,
+2020,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",1710,
+2021,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",2302,
+2022,"DK","Denmark","Any rape","ANY_R","Female","F","Number","NR",2499,
+2014,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",773,
+2015,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",927,
+2016,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",1283,
+2017,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",1583,
+2018,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",1881,
+2019,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",1979,
+2020,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",1859,
+2021,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",2580,
+2022,"DK","Denmark","Any rape","ANY_R","Total","T","Number","NR",2708,
+2014,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"EE","Estonia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"EE","Estonia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2015,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2016,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2017,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2018,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2019,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2020,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2021,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2022,"EE","Estonia","Domestic rape","DR","Female","F","Number","NR",,
+2014,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",,
+2015,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",,
+2016,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",,
+2017,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",45,
+2018,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",79,
+2019,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",72,
+2020,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",46,
+2021,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",36,
+2022,"EE","Estonia","Domestic rape","DR","Total","T","Number","NR",37,
+2014,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2020,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2021,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2022,"EE","Estonia","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2020,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2021,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2022,"EE","Estonia","Any rape","ANY_R","Total","T","Number","NR",,
+2014,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"EL","Greece","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",37,"d"
+2022,"EL","Greece","Intimate partner rape","IPR","Total","T","Number","NR",74,"d"
+2014,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2015,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2016,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2017,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2018,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2019,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",,
+2020,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",46,"d"
+2021,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",44,"d"
+2022,"EL","Greece","Domestic rape","DR","Female","F","Number","NR",84,"d"
+2014,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2015,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2016,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2017,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2018,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2019,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",,
+2020,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",48,"d"
+2021,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",45,"d"
+2022,"EL","Greece","Domestic rape","DR","Total","T","Number","NR",87,"d"
+2014,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",194,"d"
+2015,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",183,"d"
+2016,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",217,"d"
+2017,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",223,"d"
+2018,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",142,"d"
+2019,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",148,"d"
+2020,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",126,"d"
+2021,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",226,"d"
+2022,"EL","Greece","Any rape","ANY_R","Female","F","Number","NR",303,"d"
+2014,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",203,"d"
+2015,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",192,"d"
+2016,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",244,"d"
+2017,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",262,"d"
+2018,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",181,"d"
+2019,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",187,"d"
+2020,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",152,"d"
+2021,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",265,"d"
+2022,"EL","Greece","Any rape","ANY_R","Total","T","Number","NR",334,"d"
+2014,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",141,
+2015,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",169,
+2016,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",147,
+2017,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",181,
+2018,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",202,
+2019,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",273,
+2020,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",269,
+2021,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",299,
+2022,"ES","Spain","Intimate partner rape","IPR","Female","F","Number","NR",379,
+2014,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",144,
+2015,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",172,
+2016,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",150,
+2017,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",183,
+2018,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",203,
+2019,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",276,
+2020,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",270,
+2021,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",304,
+2022,"ES","Spain","Intimate partner rape","IPR","Total","T","Number","NR",384,
+2014,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",199,
+2015,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",234,
+2016,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",213,
+2017,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",239,
+2018,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",287,
+2019,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",350,
+2020,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",350,
+2021,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",385,
+2022,"ES","Spain","Domestic rape","DR","Female","F","Number","NR",489,
+2014,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",206,
+2015,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",244,
+2016,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",228,
+2017,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",248,
+2018,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",298,
+2019,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",360,
+2020,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",362,
+2021,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",411,
+2022,"ES","Spain","Domestic rape","DR","Total","T","Number","NR",507,
+2014,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1207,
+2015,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1245,
+2016,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1273,
+2017,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1431,
+2018,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1680,
+2019,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1550,
+2020,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1384,
+2021,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",1774,
+2022,"ES","Spain","Any rape","ANY_R","Female","F","Number","NR",2384,
+2014,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1331,
+2015,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1353,
+2016,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1421,
+2017,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1553,
+2018,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1848,
+2019,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1685,
+2020,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1496,
+2021,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",1949,
+2022,"ES","Spain","Any rape","ANY_R","Total","T","Number","NR",2641,
+2014,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",95,"d"
+2015,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",84,"d"
+2016,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",110,"d"
+2017,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",77,"d"
+2018,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",165,"d"
+2019,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",136,"d"
+2020,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",155,"d"
+2021,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",145,"d"
+2022,"FI","Finland","Intimate partner rape","IPR","Female","F","Number","NR",131,"d"
+2014,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",96,"d"
+2015,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",84,"d"
+2016,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",115,"d"
+2017,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",77,"d"
+2018,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",166,"d"
+2019,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",136,"d"
+2020,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",155,"d"
+2021,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",147,"d"
+2022,"FI","Finland","Intimate partner rape","IPR","Total","T","Number","NR",131,"d"
+2014,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",135,"d"
+2015,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",110,"d"
+2016,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",130,"d"
+2017,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",99,"d"
+2018,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",213,"d"
+2019,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",194,"d"
+2020,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",193,"d"
+2021,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",186,"d"
+2022,"FI","Finland","Domestic rape","DR","Female","F","Number","NR",176,"d"
+2014,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",136,"d"
+2015,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",110,"d"
+2016,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",138,"d"
+2017,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",101,"d"
+2018,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",217,"d"
+2019,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",196,"d"
+2020,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",206,"d"
+2021,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",189,"d"
+2022,"FI","Finland","Domestic rape","DR","Total","T","Number","NR",177,"d"
+2014,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",943,"d"
+2015,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1002,"d"
+2016,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1086,"d"
+2017,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1195,"d"
+2018,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1339,"d"
+2019,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1440,"d"
+2020,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1438,"d"
+2021,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1824,"d"
+2022,"FI","Finland","Any rape","ANY_R","Female","F","Number","NR",1737,"d"
+2014,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",976,"d"
+2015,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1027,"d"
+2016,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1130,"d"
+2017,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1231,"d"
+2018,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1379,"d"
+2019,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1499,"d"
+2020,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1508,"d"
+2021,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1887,"d"
+2022,"FI","Finland","Any rape","ANY_R","Total","T","Number","NR",1807,"d"
+2014,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",2122,"d"
+2017,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",2486,"d"
+2018,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",3090,"d"
+2019,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",3943,"d"
+2020,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",4999,"d"
+2021,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",6558,"d"
+2022,"FR","France","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",2145,"d"
+2017,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",2525,"d"
+2018,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",3123,"d"
+2019,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",4011,"d"
+2020,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",5086,"d"
+2021,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",6670,"d"
+2022,"FR","France","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"FR","France","Domestic rape","DR","Female","F","Number","NR",,
+2015,"FR","France","Domestic rape","DR","Female","F","Number","NR",,
+2016,"FR","France","Domestic rape","DR","Female","F","Number","NR",2483,"d"
+2017,"FR","France","Domestic rape","DR","Female","F","Number","NR",2901,"d"
+2018,"FR","France","Domestic rape","DR","Female","F","Number","NR",3465,"d"
+2019,"FR","France","Domestic rape","DR","Female","F","Number","NR",4315,"d"
+2020,"FR","France","Domestic rape","DR","Female","F","Number","NR",5438,"d"
+2021,"FR","France","Domestic rape","DR","Female","F","Number","NR",7173,"d"
+2022,"FR","France","Domestic rape","DR","Female","F","Number","NR",,
+2014,"FR","France","Domestic rape","DR","Total","T","Number","NR",,
+2015,"FR","France","Domestic rape","DR","Total","T","Number","NR",,
+2016,"FR","France","Domestic rape","DR","Total","T","Number","NR",2579,"d"
+2017,"FR","France","Domestic rape","DR","Total","T","Number","NR",3015,"d"
+2018,"FR","France","Domestic rape","DR","Total","T","Number","NR",3577,"d"
+2019,"FR","France","Domestic rape","DR","Total","T","Number","NR",4464,"d"
+2020,"FR","France","Domestic rape","DR","Total","T","Number","NR",5636,"d"
+2021,"FR","France","Domestic rape","DR","Total","T","Number","NR",7397,"d"
+2022,"FR","France","Domestic rape","DR","Total","T","Number","NR",,
+2014,"FR","France","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"FR","France","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"FR","France","Any rape","ANY_R","Female","F","Number","NR",8356,"d"
+2017,"FR","France","Any rape","ANY_R","Female","F","Number","NR",9465,"d"
+2018,"FR","France","Any rape","ANY_R","Female","F","Number","NR",11061,"d"
+2019,"FR","France","Any rape","ANY_R","Female","F","Number","NR",13064,"d"
+2020,"FR","France","Any rape","ANY_R","Female","F","Number","NR",14538,"d"
+2021,"FR","France","Any rape","ANY_R","Female","F","Number","NR",19028,"d"
+2022,"FR","France","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"FR","France","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"FR","France","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"FR","France","Any rape","ANY_R","Total","T","Number","NR",9038,"d"
+2017,"FR","France","Any rape","ANY_R","Total","T","Number","NR",10204,"d"
+2018,"FR","France","Any rape","ANY_R","Total","T","Number","NR",11888,"d"
+2019,"FR","France","Any rape","ANY_R","Total","T","Number","NR",14028,"d"
+2020,"FR","France","Any rape","ANY_R","Total","T","Number","NR",15609,"d"
+2021,"FR","France","Any rape","ANY_R","Total","T","Number","NR",20467,"d"
+2022,"FR","France","Any rape","ANY_R","Total","T","Number","NR",,
+2014,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"HR","Croatia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"HR","Croatia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2015,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2016,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2017,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2018,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2019,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2020,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2021,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2022,"HR","Croatia","Domestic rape","DR","Female","F","Number","NR",,
+2014,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2015,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2016,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2017,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2018,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2019,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2020,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2021,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2022,"HR","Croatia","Domestic rape","DR","Total","T","Number","NR",,
+2014,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",389,
+2015,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",354,
+2016,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",398,
+2017,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",299,
+2018,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",353,
+2019,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",570,
+2020,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",392,
+2021,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",545,
+2022,"HR","Croatia","Any rape","ANY_R","Female","F","Number","NR",467,
+2014,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",429,
+2015,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",381,
+2016,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",423,
+2017,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",320,
+2018,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",384,
+2019,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",637,
+2020,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",420,
+2021,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",630,
+2022,"HR","Croatia","Any rape","ANY_R","Total","T","Number","NR",493,
+2014,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",50,
+2020,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",44,
+2021,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",55,
+2022,"HU","Hungary","Intimate partner rape","IPR","Female","F","Number","NR",61,
+2014,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",52,
+2020,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",47,
+2021,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",55,
+2022,"HU","Hungary","Intimate partner rape","IPR","Total","T","Number","NR",61,
+2014,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",,
+2015,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",,
+2016,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",,
+2017,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",,
+2018,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",,
+2019,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",82,
+2020,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",128,
+2021,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",107,
+2022,"HU","Hungary","Domestic rape","DR","Female","F","Number","NR",167,
+2014,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",,
+2015,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",,
+2016,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",,
+2017,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",,
+2018,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",,
+2019,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",93,
+2020,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",151,
+2021,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",120,
+2022,"HU","Hungary","Domestic rape","DR","Total","T","Number","NR",193,
+2014,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",231,
+2020,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",358,
+2021,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",349,
+2022,"HU","Hungary","Any rape","ANY_R","Female","F","Number","NR",435,
+2014,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",316,
+2020,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",459,
+2021,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",442,
+2022,"HU","Hungary","Any rape","ANY_R","Total","T","Number","NR",553,
+2014,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"IE","Ireland","Intimate partner rape","IPR","Female","F","Number","NR",209,"d"
+2014,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"IE","Ireland","Intimate partner rape","IPR","Total","T","Number","NR",211,"d"
+2014,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2015,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2016,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2017,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2018,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2019,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2020,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2021,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",,
+2022,"IE","Ireland","Domestic rape","DR","Female","F","Number","NR",281,"d"
+2014,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2015,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2016,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2017,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2018,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2019,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2020,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2021,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",,
+2022,"IE","Ireland","Domestic rape","DR","Total","T","Number","NR",310,"d"
+2014,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",431,"d"
+2015,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",476,"d"
+2016,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",463,"d"
+2017,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",596,"d"
+2018,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",724,"d"
+2019,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",774,"d"
+2020,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",723,"d"
+2021,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",849,"d"
+2022,"IE","Ireland","Any rape","ANY_R","Female","F","Number","NR",880,"d"
+2014,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",480,"d"
+2015,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",519,"d"
+2016,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",515,"d"
+2017,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",656,"d"
+2018,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",808,"d"
+2019,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",853,"d"
+2020,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",808,"d"
+2021,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",942,"d"
+2022,"IE","Ireland","Any rape","ANY_R","Total","T","Number","NR",954,"d"
+2014,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"IT","Italy","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"IT","Italy","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2015,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2016,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2017,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2018,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2019,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2020,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2021,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2022,"IT","Italy","Domestic rape","DR","Female","F","Number","NR",,
+2014,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2015,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2016,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2017,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2018,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2019,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2020,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2021,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2022,"IT","Italy","Domestic rape","DR","Total","T","Number","NR",,
+2014,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2020,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2021,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2022,"IT","Italy","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2020,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2021,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2022,"IT","Italy","Any rape","ANY_R","Total","T","Number","NR",,
+2014,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",6,"d"
+2015,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",3,"d"
+2016,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",7,"d"
+2017,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",4,"d"
+2018,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",6,"d"
+2019,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",9,"d"
+2020,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",4,"d"
+2021,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",4,"d"
+2022,"LT","Lithuania","Intimate partner rape","IPR","Female","F","Number","NR",6,"d"
+2014,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",6,"d"
+2015,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",3,"d"
+2016,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",7,"d"
+2017,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",4,"d"
+2018,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",6,"d"
+2019,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",9,"d"
+2020,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",4,"d"
+2021,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",4,"d"
+2022,"LT","Lithuania","Intimate partner rape","IPR","Total","T","Number","NR",6,"d"
+2014,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",10,"d"
+2015,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",9,"d"
+2016,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",14,"d"
+2017,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",16,"d"
+2018,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",22,"d"
+2019,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",17,"d"
+2020,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",14,"d"
+2021,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",12,"d"
+2022,"LT","Lithuania","Domestic rape","DR","Female","F","Number","NR",12,"d"
+2014,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",10,"d"
+2015,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",9,"d"
+2016,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",14,"d"
+2017,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",16,"d"
+2018,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",22,"d"
+2019,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",17,"d"
+2020,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",14,"d"
+2021,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",12,"d"
+2022,"LT","Lithuania","Domestic rape","DR","Total","T","Number","NR",12,"d"
+2014,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",92,"d"
+2015,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",94,"d"
+2016,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",140,"d"
+2017,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",141,"d"
+2018,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",126,"d"
+2019,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",101,"d"
+2020,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",66,"d"
+2021,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",62,"d"
+2022,"LT","Lithuania","Any rape","ANY_R","Female","F","Number","NR",59,"d"
+2014,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",93,"d"
+2015,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",94,"d"
+2016,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",143,"d"
+2017,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",141,"d"
+2018,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",126,"d"
+2019,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",101,"d"
+2020,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",66,"d"
+2021,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",62,"d"
+2022,"LT","Lithuania","Any rape","ANY_R","Total","T","Number","NR",59,"d"
+2014,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"LU","Luxembourg","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"LU","Luxembourg","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",5,"d"
+2019,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",12,"d"
+2020,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",20,"d"
+2021,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",13,"d"
+2022,"LU","Luxembourg","Domestic rape","DR","Female","F","Number","NR",9,"d"
+2014,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",6,"d"
+2019,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",17,"d"
+2020,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",27,"d"
+2021,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",15,"d"
+2022,"LU","Luxembourg","Domestic rape","DR","Total","T","Number","NR",11,"d"
+2014,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",18,"d"
+2019,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",37,"d"
+2020,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",40,"d"
+2021,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",26,"d"
+2022,"LU","Luxembourg","Any rape","ANY_R","Female","F","Number","NR",22,"d"
+2014,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",21,"d"
+2019,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",50,"d"
+2020,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",48,"d"
+2021,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",33,"d"
+2022,"LU","Luxembourg","Any rape","ANY_R","Total","T","Number","NR",33,"d"
+2014,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",3,"d"
+2015,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",6,"d"
+2016,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",4,"d"
+2017,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",11,"d"
+2018,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",6,"d"
+2019,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",5,"d"
+2020,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",8,"d"
+2021,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",11,"d"
+2022,"LV","Latvia","Intimate partner rape","IPR","Female","F","Number","NR",10,"d"
+2014,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",3,"d"
+2015,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",6,"d"
+2016,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",4,"d"
+2017,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",11,"d"
+2018,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",6,"d"
+2019,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",5,"d"
+2020,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",8,"d"
+2021,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",11,"d"
+2022,"LV","Latvia","Intimate partner rape","IPR","Total","T","Number","NR",10,"d"
+2014,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",14,"d"
+2015,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",17,"d"
+2016,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",14,"d"
+2017,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",24,"d"
+2018,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",27,"d"
+2019,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",17,"d"
+2020,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",26,"d"
+2021,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",17,"d"
+2022,"LV","Latvia","Domestic rape","DR","Female","F","Number","NR",34,"d"
+2014,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",17,"d"
+2015,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",23,"d"
+2016,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",23,"d"
+2017,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",27,"d"
+2018,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",32,"d"
+2019,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",23,"d"
+2020,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",30,"d"
+2021,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",19,"d"
+2022,"LV","Latvia","Domestic rape","DR","Total","T","Number","NR",41,"d"
+2014,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",55,"d"
+2015,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",48,"d"
+2016,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",81,"d"
+2017,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",97,"d"
+2018,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",105,"d"
+2019,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",88,"d"
+2020,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",90,"d"
+2021,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",96,"d"
+2022,"LV","Latvia","Any rape","ANY_R","Female","F","Number","NR",157,"d"
+2014,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",57,"d"
+2015,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",52,"d"
+2016,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",94,"d"
+2017,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",107,"d"
+2018,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",119,"d"
+2019,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",107,"d"
+2020,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",101,"d"
+2021,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",102,"d"
+2022,"LV","Latvia","Any rape","ANY_R","Total","T","Number","NR",168,"d"
+2014,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"MT","Malta","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"MT","Malta","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2015,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2016,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2017,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2018,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2019,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2020,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2021,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2022,"MT","Malta","Domestic rape","DR","Female","F","Number","NR",,
+2014,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2015,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2016,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2017,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2018,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2019,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2020,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2021,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2022,"MT","Malta","Domestic rape","DR","Total","T","Number","NR",,
+2014,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",11,
+2015,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",23,
+2016,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",26,
+2017,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",19,
+2018,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",18,
+2019,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",29,
+2020,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",19,
+2021,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",28,
+2022,"MT","Malta","Any rape","ANY_R","Female","F","Number","NR",35,
+2014,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",11,
+2015,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",23,
+2016,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",27,
+2017,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",19,
+2018,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",18,
+2019,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",31,
+2020,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",20,
+2021,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",30,
+2022,"MT","Malta","Any rape","ANY_R","Total","T","Number","NR",38,
+2014,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"NL","Netherlands","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"NL","Netherlands","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2015,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2016,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2017,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2018,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2019,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2020,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2021,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2022,"NL","Netherlands","Domestic rape","DR","Female","F","Number","NR",,
+2014,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2015,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2016,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2017,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2018,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2019,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2020,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2021,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2022,"NL","Netherlands","Domestic rape","DR","Total","T","Number","NR",,
+2014,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2020,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2021,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2022,"NL","Netherlands","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2020,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2021,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2022,"NL","Netherlands","Any rape","ANY_R","Total","T","Number","NR",,
+2014,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"PL","Poland","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"PL","Poland","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2015,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2016,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2017,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2018,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2019,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2020,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2021,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2022,"PL","Poland","Domestic rape","DR","Female","F","Number","NR",,
+2014,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2015,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2016,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2017,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2018,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2019,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2020,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2021,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2022,"PL","Poland","Domestic rape","DR","Total","T","Number","NR",,
+2014,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",752,
+2017,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",679,
+2018,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",730,
+2019,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",694,
+2020,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",546,
+2021,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",575,
+2022,"PL","Poland","Any rape","ANY_R","Female","F","Number","NR",585,
+2014,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",814,
+2015,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",672,
+2016,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",795,
+2017,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",722,
+2018,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",764,
+2019,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",719,
+2020,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",573,
+2021,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",599,
+2022,"PL","Poland","Any rape","ANY_R","Total","T","Number","NR",615,
+2014,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"PT","Portugal","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"PT","Portugal","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2015,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2016,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2017,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2018,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2019,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2020,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2021,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2022,"PT","Portugal","Domestic rape","DR","Female","F","Number","NR",,
+2014,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2015,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2016,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2017,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2018,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2019,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2020,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2021,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2022,"PT","Portugal","Domestic rape","DR","Total","T","Number","NR",,
+2014,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",169,
+2015,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",173,
+2016,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",165,
+2017,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",183,
+2018,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",215,
+2019,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",188,
+2020,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",159,
+2021,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",156,
+2022,"PT","Portugal","Any rape","ANY_R","Female","F","Number","NR",250,
+2014,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",184,
+2015,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",197,
+2016,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",181,
+2017,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",203,
+2018,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",237,
+2019,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",209,
+2020,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",173,
+2021,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",171,
+2022,"PT","Portugal","Any rape","ANY_R","Total","T","Number","NR",272,
+2014,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"RO","Romania","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",28,"d"
+2015,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",39,"d"
+2016,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",40,"d"
+2017,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",90,"d"
+2018,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",50,"d"
+2019,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",84,"d"
+2020,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",84,"d"
+2021,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",156,"d"
+2022,"RO","Romania","Intimate partner rape","IPR","Total","T","Number","NR",287,"d"
+2014,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",149,"d"
+2015,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",193,"d"
+2016,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",211,"d"
+2017,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",273,"d"
+2018,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",240,"d"
+2019,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",253,"d"
+2020,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",327,"d"
+2021,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",375,"d"
+2022,"RO","Romania","Domestic rape","DR","Female","F","Number","NR",516,"d"
+2014,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",166,"d"
+2015,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",205,"d"
+2016,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",234,"d"
+2017,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",295,"d"
+2018,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",258,"d"
+2019,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",288,"d"
+2020,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",345,"d"
+2021,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",403,"d"
+2022,"RO","Romania","Domestic rape","DR","Total","T","Number","NR",546,"d"
+2014,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",654,"d"
+2018,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",555,"d"
+2019,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",611,"d"
+2020,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",680,"d"
+2021,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",802,"d"
+2022,"RO","Romania","Any rape","ANY_R","Female","F","Number","NR",1014,"d"
+2014,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",726,"d"
+2018,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",650,"d"
+2019,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",692,"d"
+2020,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",754,"d"
+2021,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",899,"d"
+2022,"RO","Romania","Any rape","ANY_R","Total","T","Number","NR",1080,"d"
+2014,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",1621,"d"
+2020,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",1680,"d"
+2021,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",2046,"d"
+2022,"SE","Sweden","Intimate partner rape","IPR","Female","F","Number","NR",1719,"d"
+2014,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",1659,"d"
+2020,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",1726,"d"
+2021,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",2094,"d"
+2022,"SE","Sweden","Intimate partner rape","IPR","Total","T","Number","NR",1772,"d"
+2014,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",,
+2015,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",,
+2016,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",,
+2017,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",,
+2018,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",,
+2019,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",1945,"d"
+2020,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",1784,"d"
+2021,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",2155,"d"
+2022,"SE","Sweden","Domestic rape","DR","Female","F","Number","NR",1823,"d"
+2014,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",,
+2015,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",,
+2016,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",,
+2017,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",,
+2018,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",,
+2019,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",1996,"d"
+2020,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",1837,"d"
+2021,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",2215,"d"
+2022,"SE","Sweden","Domestic rape","DR","Total","T","Number","NR",1892,"d"
+2014,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",3395,"d"
+2015,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",3333,"d"
+2016,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",3559,"d"
+2017,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",4041,"d"
+2018,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",4273,"d"
+2019,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",4954,"d"
+2020,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",4954,"d"
+2021,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",5676,"d"
+2022,"SE","Sweden","Any rape","ANY_R","Female","F","Number","NR",4988,"d"
+2014,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",3525,"d"
+2015,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",3474,"d"
+2016,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",3706,"d"
+2017,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",4248,"d"
+2018,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",4466,"d"
+2019,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",5223,"d"
+2020,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",5234,"d"
+2021,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",5981,"d"
+2022,"SE","Sweden","Any rape","ANY_R","Total","T","Number","NR",5288,"d"
+2014,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",15,"d"
+2015,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",17,"d"
+2016,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",11,"d"
+2017,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",14,"d"
+2018,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",24,"d"
+2019,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",11,"d"
+2020,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",22,"d"
+2021,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",19,"d"
+2022,"SI","Slovenia","Intimate partner rape","IPR","Female","F","Number","NR",28,"d"
+2014,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",15,"d"
+2015,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",17,"d"
+2016,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",11,"d"
+2017,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",14,"d"
+2018,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",24,"d"
+2019,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",11,"d"
+2020,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",22,"d"
+2021,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",19,"d"
+2022,"SI","Slovenia","Intimate partner rape","IPR","Total","T","Number","NR",29,"d"
+2014,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",52,"d"
+2015,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",47,"d"
+2016,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",37,"d"
+2017,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",59,"d"
+2018,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",59,"d"
+2019,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",56,"d"
+2020,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",56,"d"
+2021,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",74,"d"
+2022,"SI","Slovenia","Domestic rape","DR","Female","F","Number","NR",79,"d"
+2014,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",55,"d"
+2015,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",52,"d"
+2016,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",43,"d"
+2017,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",67,"d"
+2018,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",62,"d"
+2019,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",61,"d"
+2020,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",64,"d"
+2021,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",80,"d"
+2022,"SI","Slovenia","Domestic rape","DR","Total","T","Number","NR",91,"d"
+2014,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",144,"d"
+2015,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",107,"d"
+2016,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",138,"d"
+2017,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",136,"d"
+2018,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",127,"d"
+2019,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",159,"d"
+2020,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",125,"d"
+2021,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",166,"d"
+2022,"SI","Slovenia","Any rape","ANY_R","Female","F","Number","NR",200,"d"
+2014,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",172,"d"
+2015,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",131,"d"
+2016,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",164,"d"
+2017,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",159,"d"
+2018,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",141,"d"
+2019,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",182,"d"
+2020,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",145,"d"
+2021,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",177,"d"
+2022,"SI","Slovenia","Any rape","ANY_R","Total","T","Number","NR",223,"d"
+2014,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2015,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2016,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2017,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2018,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2019,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2020,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2021,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2022,"SK","Slovakia","Intimate partner rape","IPR","Female","F","Number","NR",,
+2014,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2015,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2016,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2017,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2018,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2019,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2020,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2021,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2022,"SK","Slovakia","Intimate partner rape","IPR","Total","T","Number","NR",,
+2014,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2015,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2016,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2017,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2018,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2019,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2020,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2021,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2022,"SK","Slovakia","Domestic rape","DR","Female","F","Number","NR",,
+2014,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2015,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2016,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2017,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2018,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2019,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2020,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2021,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2022,"SK","Slovakia","Domestic rape","DR","Total","T","Number","NR",,
+2014,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2015,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2016,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2017,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2018,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2019,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2020,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2021,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2022,"SK","Slovakia","Any rape","ANY_R","Female","F","Number","NR",,
+2014,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2015,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2016,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2017,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2018,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2019,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2020,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2021,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,
+2022,"SK","Slovakia","Any rape","ANY_R","Total","T","Number","NR",,

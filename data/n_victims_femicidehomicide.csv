@@ -1,0 +1,1459 @@
+"time","_geo","geo","type_vio","_type_vio","sex_vic","_sex_vic","unit","_unit","value","_flag"
+2014,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"AT","Austria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"AT","Austria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",14,
+2016,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",23,
+2017,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",29,
+2018,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",31,
+2019,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",21,
+2020,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",27,
+2021,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",26,
+2022,"AT","Austria","Domestic homicide","DH","Female","F","Number","NR",31,
+2014,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"AT","Austria","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",23,
+2015,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",17,
+2016,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",31,
+2017,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",37,
+2018,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",44,
+2019,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",40,
+2020,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",37,
+2021,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",40,
+2022,"AT","Austria","Any homicide","ANY_H","Female","F","Number","NR",41,
+2014,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"AT","Austria","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"BE","Belgium","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2015,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",27,"d"
+2016,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2017,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",15,"d"
+2018,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",12,"d"
+2019,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",16,"d"
+2020,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",9,"d"
+2021,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",9,"d"
+2022,"BE","Belgium","Intimate partner homicide","IPH","Total","T","Number","NR",14,"d"
+2014,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"BE","Belgium","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",21,"d"
+2015,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",50,"d"
+2016,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",14,"d"
+2017,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",36,"d"
+2018,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",26,"d"
+2019,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",27,"d"
+2020,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",22,"d"
+2021,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",27,"d"
+2022,"BE","Belgium","Domestic homicide","DH","Total","T","Number","NR",25,"d"
+2014,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2019,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2020,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2021,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2022,"BE","Belgium","Any homicide","ANY_H","Female","F","Number","NR",,
+2014,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",210,"d"
+2015,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",231,"d"
+2016,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",175,"d"
+2017,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",198,"d"
+2018,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",192,"d"
+2019,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",147,"d"
+2020,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",150,"d"
+2021,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",154,"d"
+2022,"BE","Belgium","Any homicide","ANY_H","Total","T","Number","NR",179,"d"
+2014,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"BG","Bulgaria","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"BG","Bulgaria","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"BG","Bulgaria","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"BG","Bulgaria","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",26,
+2015,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",29,
+2016,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",22,
+2017,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",35,
+2018,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",38,
+2019,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",23,
+2020,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",26,
+2021,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",28,
+2022,"BG","Bulgaria","Any homicide","ANY_H","Female","F","Number","NR",29,
+2014,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"BG","Bulgaria","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"CY","Cyprus","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"CY","Cyprus","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",2,
+2019,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",2,
+2020,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",5,
+2021,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"CY","Cyprus","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"CY","Cyprus","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",5,
+2015,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",3,
+2016,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",5,
+2017,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",0,
+2018,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",6,
+2019,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",10,
+2020,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",5,
+2021,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",5,
+2022,"CY","Cyprus","Any homicide","ANY_H","Female","F","Number","NR",4,
+2014,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"CY","Cyprus","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",11,"d"
+2020,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",13,"d"
+2021,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2022,"CZ","Czechia","Intimate partner homicide","IPH","Female","F","Number","NR",8,"d"
+2014,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",13,"d"
+2020,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",14,"d"
+2021,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",9,"d"
+2022,"CZ","Czechia","Intimate partner homicide","IPH","Total","T","Number","NR",13,"d"
+2014,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",14,"d"
+2020,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",12,"d"
+2021,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",9,"d"
+2022,"CZ","Czechia","Domestic homicide","DH","Female","F","Number","NR",20,"d"
+2014,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",22,"d"
+2020,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",21,"d"
+2021,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",15,"d"
+2022,"CZ","Czechia","Domestic homicide","DH","Total","T","Number","NR",33,"d"
+2014,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",,
+2019,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",34,"d"
+2020,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",37,"d"
+2021,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",28,"d"
+2022,"CZ","Czechia","Any homicide","ANY_H","Female","F","Number","NR",34,"d"
+2014,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",87,"d"
+2020,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",77,"d"
+2021,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",57,"d"
+2022,"CZ","Czechia","Any homicide","ANY_H","Total","T","Number","NR",86,"d"
+2014,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",167,"d"
+2015,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",139,"d"
+2016,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",164,"d"
+2017,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",153,"d"
+2018,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",127,"d"
+2019,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",123,"d"
+2020,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",146,"d"
+2021,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",121,"d"
+2022,"DE","Germany","Intimate partner homicide","IPH","Female","F","Number","NR",137,"d"
+2014,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",197,"d"
+2015,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",163,"d"
+2016,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",181,"d"
+2017,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",189,"d"
+2018,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",155,"d"
+2019,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",156,"d"
+2020,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",177,"d"
+2021,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",135,"d"
+2022,"DE","Germany","Intimate partner homicide","IPH","Total","T","Number","NR",158,"d"
+2014,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",242,"d"
+2015,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",210,"d"
+2016,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",238,"d"
+2017,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",231,"d"
+2018,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",204,"d"
+2019,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",187,"d"
+2020,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",225,"d"
+2021,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",207,"d"
+2022,"DE","Germany","Domestic homicide","DH","Female","F","Number","NR",198,"d"
+2014,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",293,"d"
+2016,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",325,"d"
+2017,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",336,"d"
+2018,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",310,"d"
+2019,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",282,"d"
+2020,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",332,"d"
+2021,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",286,"d"
+2022,"DE","Germany","Domestic homicide","DH","Total","T","Number","NR",271,"d"
+2014,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",339,"d"
+2015,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",327,"d"
+2016,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",469,"d"
+2017,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",380,"d"
+2018,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",367,"d"
+2019,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",276,"d"
+2020,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",357,"d"
+2021,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",337,"d"
+2022,"DE","Germany","Any homicide","ANY_H","Female","F","Number","NR",349,"d"
+2014,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",716,"d"
+2015,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",682,"d"
+2016,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",963,"d"
+2017,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",813,"d"
+2018,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",788,"d"
+2019,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",623,"d"
+2020,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",782,"d"
+2021,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",695,"d"
+2022,"DE","Germany","Any homicide","ANY_H","Total","T","Number","NR",686,"d"
+2014,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"DK","Denmark","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"DK","Denmark","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"DK","Denmark","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"DK","Denmark","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",29,
+2015,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",23,
+2016,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",19,
+2017,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",15,
+2018,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",19,
+2019,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",24,
+2020,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",15,
+2021,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",14,
+2022,"DK","Denmark","Any homicide","ANY_H","Female","F","Number","NR",23,
+2014,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",65,
+2015,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",57,
+2016,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",48,
+2017,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",58,
+2018,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",52,
+2019,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",50,
+2020,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",48,
+2021,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",37,
+2022,"DK","Denmark","Any homicide","ANY_H","Total","T","Number","NR",58,
+2014,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"EE","Estonia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"EE","Estonia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"EE","Estonia","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"EE","Estonia","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",9,
+2015,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",10,
+2016,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",9,
+2017,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",8,
+2018,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",5,
+2019,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",6,
+2020,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",10,
+2021,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",4,
+2022,"EE","Estonia","Any homicide","ANY_H","Female","F","Number","NR",,
+2014,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"EE","Estonia","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",11,"d"
+2016,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",13,"d"
+2017,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2018,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2021,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",12,"d"
+2022,"EL","Greece","Intimate partner homicide","IPH","Female","F","Number","NR",13,"d"
+2014,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"EL","Greece","Intimate partner homicide","IPH","Total","T","Number","NR",14,"d"
+2014,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",12,"d"
+2015,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",11,"d"
+2016,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",13,"d"
+2017,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2018,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",13,"d"
+2019,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2020,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2021,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",23,"d"
+2022,"EL","Greece","Domestic homicide","DH","Female","F","Number","NR",24,"d"
+2014,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"EL","Greece","Domestic homicide","DH","Total","T","Number","NR",36,"d"
+2014,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",27,"d"
+2015,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",30,"d"
+2016,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",26,"d"
+2017,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2018,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",29,"d"
+2019,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",19,"d"
+2020,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",18,"d"
+2021,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",33,"d"
+2022,"EL","Greece","Any homicide","ANY_H","Female","F","Number","NR",45,"d"
+2014,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",107,"d"
+2015,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",93,"d"
+2016,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",84,"d"
+2017,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",86,"d"
+2018,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",99,"d"
+2019,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",78,"d"
+2020,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",78,"d"
+2021,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",89,"d"
+2022,"EL","Greece","Any homicide","ANY_H","Total","T","Number","NR",117,"d"
+2014,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",57,
+2015,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",60,
+2016,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",48,
+2017,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",47,
+2018,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",47,
+2019,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",45,
+2020,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",47,
+2021,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",45,
+2022,"ES","Spain","Intimate partner homicide","IPH","Female","F","Number","NR",54,
+2014,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",62,
+2015,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",69,
+2016,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",54,
+2017,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",54,
+2018,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",53,
+2019,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",49,
+2020,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",55,
+2021,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",50,
+2022,"ES","Spain","Intimate partner homicide","IPH","Total","T","Number","NR",58,
+2014,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",69,
+2015,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",76,
+2016,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",67,
+2017,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",64,
+2018,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",73,
+2019,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",68,
+2020,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",77,
+2021,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",60,
+2022,"ES","Spain","Domestic homicide","DH","Female","F","Number","NR",80,
+2014,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",88,
+2015,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",101,
+2016,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",91,
+2017,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",94,
+2018,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",95,
+2019,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",97,
+2020,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",112,
+2021,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",81,
+2022,"ES","Spain","Domestic homicide","DH","Total","T","Number","NR",98,
+2014,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",127,
+2015,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",121,
+2016,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",113,
+2017,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",113,
+2018,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",117,
+2019,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",126,
+2020,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",119,
+2021,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",97,
+2022,"ES","Spain","Any homicide","ANY_H","Female","F","Number","NR",121,
+2014,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",323,
+2015,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",302,
+2016,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",294,
+2017,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",307,
+2018,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",290,
+2019,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",331,
+2020,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",298,
+2021,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",290,
+2022,"ES","Spain","Any homicide","ANY_H","Total","T","Number","NR",325,
+2014,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2015,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2016,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2017,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2018,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2019,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2020,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2021,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",8,"d"
+2022,"FI","Finland","Intimate partner homicide","IPH","Female","F","Number","NR",8,"d"
+2014,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2015,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",9,"d"
+2016,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",8,"d"
+2017,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",7,"d"
+2018,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",11,"d"
+2019,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",6,"d"
+2020,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2021,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",8,"d"
+2022,"FI","Finland","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2014,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2015,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2016,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2017,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",6,"d"
+2018,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2019,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2020,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2021,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",15,"d"
+2022,"FI","Finland","Domestic homicide","DH","Female","F","Number","NR",13,"d"
+2014,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",17,"d"
+2015,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",14,"d"
+2016,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",13,"d"
+2017,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",9,"d"
+2018,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",15,"d"
+2019,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",12,"d"
+2020,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",18,"d"
+2021,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",24,"d"
+2022,"FI","Finland","Domestic homicide","DH","Total","T","Number","NR",20,"d"
+2014,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",27,"d"
+2015,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",17,"d"
+2016,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",21,"d"
+2017,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",26,"d"
+2018,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",25,"d"
+2019,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2020,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",20,"d"
+2021,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",28,"d"
+2022,"FI","Finland","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2014,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",86,"d"
+2015,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",73,"d"
+2016,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",65,"d"
+2017,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",62,"d"
+2018,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",77,"d"
+2019,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",66,"d"
+2020,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",78,"d"
+2021,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",74,"d"
+2022,"FI","Finland","Any homicide","ANY_H","Total","T","Number","NR",65,"d"
+2014,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",122,"d"
+2015,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",115,"d"
+2016,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",109,"d"
+2017,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",130,"d"
+2018,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",121,"d"
+2019,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",146,"d"
+2020,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",102,"d"
+2021,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",122,"d"
+2022,"FR","France","Intimate partner homicide","IPH","Female","F","Number","NR",118,"d"
+2014,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",143,"d"
+2015,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",136,"d"
+2016,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",157,"d"
+2017,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",151,"d"
+2018,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",149,"d"
+2019,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",173,"d"
+2020,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",125,"d"
+2021,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",143,"d"
+2022,"FR","France","Intimate partner homicide","IPH","Total","T","Number","NR",145,"d"
+2014,"FR","France","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"FR","France","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"FR","France","Domestic homicide","DH","Female","F","Number","NR",152,"d"
+2017,"FR","France","Domestic homicide","DH","Female","F","Number","NR",171,"d"
+2018,"FR","France","Domestic homicide","DH","Female","F","Number","NR",156,"d"
+2019,"FR","France","Domestic homicide","DH","Female","F","Number","NR",163,"d"
+2020,"FR","France","Domestic homicide","DH","Female","F","Number","NR",149,"d"
+2021,"FR","France","Domestic homicide","DH","Female","F","Number","NR",149,"d"
+2022,"FR","France","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"FR","France","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"FR","France","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"FR","France","Domestic homicide","DH","Total","T","Number","NR",232,"d"
+2017,"FR","France","Domestic homicide","DH","Total","T","Number","NR",251,"d"
+2018,"FR","France","Domestic homicide","DH","Total","T","Number","NR",244,"d"
+2019,"FR","France","Domestic homicide","DH","Total","T","Number","NR",242,"d"
+2020,"FR","France","Domestic homicide","DH","Total","T","Number","NR",229,"d"
+2021,"FR","France","Domestic homicide","DH","Total","T","Number","NR",227,"d"
+2022,"FR","France","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",271,"d"
+2017,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",288,"d"
+2018,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",283,"d"
+2019,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",296,"d"
+2020,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",227,"d"
+2021,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",259,"d"
+2022,"FR","France","Any homicide","ANY_H","Female","F","Number","NR",,
+2014,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",824,"d"
+2017,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",828,"d"
+2018,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",837,"d"
+2019,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",873,"d"
+2020,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",780,"d"
+2021,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",841,"d"
+2022,"FR","France","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",8,
+2015,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",11,
+2016,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",12,
+2017,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",9,
+2018,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",4,
+2019,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",6,
+2020,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",9,
+2021,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",4,
+2022,"HR","Croatia","Intimate partner homicide","IPH","Female","F","Number","NR",6,
+2014,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"HR","Croatia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",14,
+2015,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",15,
+2016,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",18,
+2017,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",16,
+2018,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",5,
+2019,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",7,
+2020,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",14,
+2021,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",11,
+2022,"HR","Croatia","Domestic homicide","DH","Female","F","Number","NR",12,
+2014,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",18,
+2015,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",18,
+2016,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"HR","Croatia","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",17,
+2015,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",15,
+2016,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",20,
+2017,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",18,
+2018,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",8,
+2019,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",13,
+2020,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",19,
+2021,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",14,
+2022,"HR","Croatia","Any homicide","ANY_H","Female","F","Number","NR",13,
+2014,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",35,
+2015,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",33,
+2016,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",44,
+2017,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",43,
+2018,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",22,
+2019,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",31,
+2020,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",36,
+2021,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",30,
+2022,"HR","Croatia","Any homicide","ANY_H","Total","T","Number","NR",27,
+2014,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",15,
+2020,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",18,
+2021,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",9,
+2022,"HU","Hungary","Intimate partner homicide","IPH","Female","F","Number","NR",17,
+2014,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",25,
+2020,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",24,
+2021,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",12,
+2022,"HU","Hungary","Intimate partner homicide","IPH","Total","T","Number","NR",22,
+2014,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",19,
+2020,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",25,
+2021,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",19,
+2022,"HU","Hungary","Domestic homicide","DH","Female","F","Number","NR",35,
+2014,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",34,
+2020,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",39,
+2021,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",33,
+2022,"HU","Hungary","Domestic homicide","DH","Total","T","Number","NR",50,
+2014,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",,
+2019,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",33,
+2020,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",41,
+2021,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",30,
+2022,"HU","Hungary","Any homicide","ANY_H","Female","F","Number","NR",49,
+2014,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",69,
+2020,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",95,
+2021,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",85,
+2022,"HU","Hungary","Any homicide","ANY_H","Total","T","Number","NR",106,
+2014,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"IE","Ireland","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2014,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"IE","Ireland","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2014,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"IE","Ireland","Domestic homicide","DH","Female","F","Number","NR",14,"d"
+2014,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"IE","Ireland","Domestic homicide","DH","Total","T","Number","NR",27,"d"
+2014,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",34,"d"
+2015,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",24,"d"
+2016,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2017,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",33,"d"
+2018,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",19,"d"
+2019,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",15,"d"
+2020,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2021,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",15,"d"
+2022,"IE","Ireland","Any homicide","ANY_H","Female","F","Number","NR",24,"d"
+2014,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",111,"d"
+2015,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",84,"d"
+2016,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",86,"d"
+2017,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",95,"d"
+2018,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",88,"d"
+2019,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",64,"d"
+2020,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",71,"d"
+2021,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",56,"d"
+2022,"IE","Ireland","Any homicide","ANY_H","Total","T","Number","NR",81,"d"
+2014,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",82,
+2015,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",73,
+2016,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",77,
+2017,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",57,
+2018,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",75,
+2019,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",68,
+2020,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",67,
+2021,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",70,
+2022,"IT","Italy","Intimate partner homicide","IPH","Female","F","Number","NR",61,
+2014,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",94,
+2015,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",83,
+2016,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",84,
+2017,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",67,
+2018,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",81,
+2019,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",80,
+2020,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",72,
+2021,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",78,
+2022,"IT","Italy","Intimate partner homicide","IPH","Total","T","Number","NR",67,
+2014,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",115,
+2015,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",112,
+2016,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",110,
+2017,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",96,
+2018,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",111,
+2019,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",94,
+2020,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",99,
+2021,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",103,
+2022,"IT","Italy","Domestic homicide","DH","Female","F","Number","NR",103,
+2014,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",190,
+2015,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",171,
+2016,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",150,
+2017,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",144,
+2018,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",161,
+2019,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",153,
+2020,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",146,
+2021,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",148,
+2022,"IT","Italy","Domestic homicide","DH","Total","T","Number","NR",140,
+2014,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",153,
+2015,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",143,
+2016,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",151,
+2017,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",132,
+2018,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",141,
+2019,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",111,
+2020,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",116,
+2021,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",119,
+2022,"IT","Italy","Any homicide","ANY_H","Female","F","Number","NR",125,
+2014,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",487,
+2015,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",471,
+2016,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",404,
+2017,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",376,
+2018,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",360,
+2019,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",317,
+2020,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",285,
+2021,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",303,
+2022,"IT","Italy","Any homicide","ANY_H","Total","T","Number","NR",319,
+2014,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",15,
+2015,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",14,
+2016,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",7,
+2017,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",3,
+2018,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",4,
+2019,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",9,
+2020,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",6,
+2021,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",11,
+2022,"LT","Lithuania","Intimate partner homicide","IPH","Female","F","Number","NR",8,
+2014,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",22,
+2015,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",19,
+2016,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",14,
+2017,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",7,
+2018,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",10,
+2019,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",14,
+2020,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",14,
+2021,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",12,
+2022,"LT","Lithuania","Intimate partner homicide","IPH","Total","T","Number","NR",9,
+2014,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",20,
+2015,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",20,
+2016,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",10,
+2017,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",10,
+2018,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",6,
+2019,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",12,
+2020,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",13,
+2021,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",16,
+2022,"LT","Lithuania","Domestic homicide","DH","Female","F","Number","NR",17,
+2014,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",34,
+2015,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",31,
+2016,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",21,
+2017,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",18,
+2018,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",14,
+2019,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",23,
+2020,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",28,
+2021,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",22,
+2022,"LT","Lithuania","Domestic homicide","DH","Total","T","Number","NR",24,
+2014,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",52,
+2015,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",46,
+2016,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",33,
+2017,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",26,
+2018,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",17,
+2019,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",22,
+2020,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",29,
+2021,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",22,
+2022,"LT","Lithuania","Any homicide","ANY_H","Female","F","Number","NR",29,
+2014,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",158,
+2015,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",120,
+2016,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",123,
+2017,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",100,
+2018,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",92,
+2019,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",95,
+2020,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",102,
+2021,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",72,
+2022,"LT","Lithuania","Any homicide","ANY_H","Total","T","Number","NR",67,
+2014,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"LU","Luxembourg","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"LU","Luxembourg","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",2,
+2019,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",2,
+2020,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",0,
+2021,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",0,
+2022,"LU","Luxembourg","Domestic homicide","DH","Female","F","Number","NR",1,
+2014,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",2,
+2019,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",4,
+2020,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",1,
+2021,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",0,
+2022,"LU","Luxembourg","Domestic homicide","DH","Total","T","Number","NR",3,
+2014,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",2,
+2019,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",2,
+2020,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",0,
+2021,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",1,
+2022,"LU","Luxembourg","Any homicide","ANY_H","Female","F","Number","NR",5,
+2014,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",3,
+2019,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",4,
+2020,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",2,
+2021,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",3,
+2022,"LU","Luxembourg","Any homicide","ANY_H","Total","T","Number","NR",10,
+2014,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",2,"d"
+2015,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2016,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",1,"d"
+2017,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2018,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2019,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2020,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2021,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2022,"LV","Latvia","Intimate partner homicide","IPH","Female","F","Number","NR",4,"d"
+2014,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",7,"d"
+2015,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",15,"d"
+2016,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",3,"d"
+2017,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",6,"d"
+2018,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2019,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2020,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",6,"d"
+2021,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",3,"d"
+2022,"LV","Latvia","Intimate partner homicide","IPH","Total","T","Number","NR",4,"d"
+2014,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",17,"d"
+2015,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",9,"d"
+2016,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",16,"d"
+2017,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",14,"d"
+2018,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",15,"d"
+2019,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",21,"d"
+2020,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",22,"d"
+2021,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",19,"d"
+2022,"LV","Latvia","Domestic homicide","DH","Female","F","Number","NR",18,"d"
+2014,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",43,"d"
+2015,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",23,"d"
+2016,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",36,"d"
+2017,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",32,"d"
+2018,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",23,"d"
+2019,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",24,"d"
+2020,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",27,"d"
+2021,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",25,"d"
+2022,"LV","Latvia","Domestic homicide","DH","Total","T","Number","NR",31,"d"
+2014,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",36,"d"
+2015,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",29,"d"
+2016,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",34,"d"
+2017,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",42,"d"
+2018,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",43,"d"
+2019,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",42,"d"
+2020,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",42,"d"
+2021,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",36,"d"
+2022,"LV","Latvia","Any homicide","ANY_H","Female","F","Number","NR",40,"d"
+2014,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",133,"d"
+2015,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",130,"d"
+2016,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",69,"d"
+2017,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",88,"d"
+2018,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",84,"d"
+2019,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",65,"d"
+2020,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",70,"d"
+2021,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",57,"d"
+2022,"LV","Latvia","Any homicide","ANY_H","Total","T","Number","NR",67,"d"
+2014,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",1,"d"
+2015,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",1,"d"
+2016,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",2,"d"
+2017,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",0,"d"
+2018,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",2,"d"
+2019,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",0,"d"
+2020,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",1,"d"
+2021,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",0,"d"
+2022,"MT","Malta","Intimate partner homicide","IPH","Female","F","Number","NR",2,"d"
+2014,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",1,"d"
+2015,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",1,"d"
+2016,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",2,"d"
+2017,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",0,"d"
+2018,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",2,"d"
+2019,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",0,"d"
+2020,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",1,"d"
+2021,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",1,"d"
+2022,"MT","Malta","Intimate partner homicide","IPH","Total","T","Number","NR",2,"d"
+2014,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",1,"d"
+2015,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",1,"d"
+2016,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",2,"d"
+2017,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",0,"d"
+2018,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",4,"d"
+2019,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",2,"d"
+2020,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",1,"d"
+2021,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",0,"d"
+2022,"MT","Malta","Domestic homicide","DH","Female","F","Number","NR",2,"d"
+2014,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",1,"d"
+2015,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",1,"d"
+2016,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",2,"d"
+2017,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",0,"d"
+2018,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",4,"d"
+2019,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",2,"d"
+2020,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",2,"d"
+2021,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",1,"d"
+2022,"MT","Malta","Domestic homicide","DH","Total","T","Number","NR",2,"d"
+2014,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",1,"d"
+2015,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",2,"d"
+2016,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",2,"d"
+2017,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",1,"d"
+2018,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",4,"d"
+2019,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",3,"d"
+2020,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",1,"d"
+2021,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",0,"d"
+2022,"MT","Malta","Any homicide","ANY_H","Female","F","Number","NR",3,"d"
+2014,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",6,"d"
+2015,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",4,"d"
+2016,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",5,"d"
+2017,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",10,"d"
+2018,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",7,"d"
+2019,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",5,"d"
+2020,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",7,"d"
+2021,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",2,"d"
+2022,"MT","Malta","Any homicide","ANY_H","Total","T","Number","NR",8,"d"
+2014,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",16,
+2015,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",22,
+2016,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",19,
+2017,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",17,
+2018,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",28,
+2019,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",23,
+2020,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",24,
+2021,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",23,
+2022,"NL","Netherlands","Intimate partner homicide","IPH","Female","F","Number","NR",24,
+2014,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"NL","Netherlands","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",33,
+2016,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",26,
+2017,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",26,
+2018,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",31,
+2019,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",32,
+2020,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",39,
+2021,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",27,
+2022,"NL","Netherlands","Domestic homicide","DH","Female","F","Number","NR",36,
+2014,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"NL","Netherlands","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",30,
+2015,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",42,
+2016,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",32,
+2017,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",43,
+2018,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",36,
+2019,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",44,
+2020,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",44,
+2021,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",38,
+2022,"NL","Netherlands","Any homicide","ANY_H","Female","F","Number","NR",48,
+2014,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",123,
+2015,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",104,
+2016,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",95,
+2017,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",132,
+2018,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",100,
+2019,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",109,
+2020,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",107,
+2021,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",114,
+2022,"NL","Netherlands","Any homicide","ANY_H","Total","T","Number","NR",126,
+2014,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"PL","Poland","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"PL","Poland","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"PL","Poland","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"PL","Poland","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",91,
+2015,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",108,
+2016,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",71,
+2017,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",94,
+2018,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",83,
+2019,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",80,
+2020,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",89,
+2021,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",79,
+2022,"PL","Poland","Any homicide","ANY_H","Female","F","Number","NR",91,
+2014,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",287,
+2015,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",298,
+2016,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",260,
+2017,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",287,
+2018,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",277,
+2019,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",253,
+2020,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",268,
+2021,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",273,
+2022,"PL","Poland","Any homicide","ANY_H","Total","T","Number","NR",270,
+2014,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",8,"d"
+2015,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2016,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",5,"d"
+2017,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2018,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2019,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2020,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2021,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2022,"PT","Portugal","Intimate partner homicide","IPH","Female","F","Number","NR",0,"d"
+2014,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2015,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",6,"d"
+2016,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2017,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",3,"d"
+2018,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",8,"d"
+2019,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",8,"d"
+2020,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",7,"d"
+2021,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2022,"PT","Portugal","Intimate partner homicide","IPH","Total","T","Number","NR",1,"d"
+2014,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2015,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",5,"d"
+2016,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",5,"d"
+2017,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",4,"d"
+2018,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2019,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",6,"d"
+2020,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2021,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",5,"d"
+2022,"PT","Portugal","Domestic homicide","DH","Female","F","Number","NR",1,"d"
+2014,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",11,"d"
+2015,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",7,"d"
+2016,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",5,"d"
+2017,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",6,"d"
+2018,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",8,"d"
+2019,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",9,"d"
+2020,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",7,"d"
+2021,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",9,"d"
+2022,"PT","Portugal","Domestic homicide","DH","Total","T","Number","NR",2,"d"
+2014,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2019,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2020,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2021,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2022,"PT","Portugal","Any homicide","ANY_H","Female","F","Number","NR",,
+2014,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"PT","Portugal","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",52,"d"
+2018,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"RO","Romania","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",78,"d"
+2015,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",85,"d"
+2016,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",65,"d"
+2017,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",74,"d"
+2018,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",86,"d"
+2019,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",71,"d"
+2020,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",68,"d"
+2021,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",67,"d"
+2022,"RO","Romania","Intimate partner homicide","IPH","Total","T","Number","NR",67,"d"
+2014,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",72,"d"
+2015,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",75,"d"
+2016,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",51,"d"
+2017,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",57,"d"
+2018,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",57,"d"
+2019,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",58,"d"
+2020,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",48,"d"
+2021,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",46,"d"
+2022,"RO","Romania","Domestic homicide","DH","Female","F","Number","NR",49,"d"
+2014,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",140,"d"
+2015,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",134,"d"
+2016,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",80,"d"
+2017,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",99,"d"
+2018,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",104,"d"
+2019,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",96,"d"
+2020,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",89,"d"
+2021,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",79,"d"
+2022,"RO","Romania","Domestic homicide","DH","Total","T","Number","NR",77,"d"
+2014,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",89,"d"
+2018,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",82,"d"
+2019,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",71,"d"
+2020,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",96,"d"
+2021,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",76,"d"
+2022,"RO","Romania","Any homicide","ANY_H","Female","F","Number","NR",85,"d"
+2014,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"RO","Romania","Any homicide","ANY_H","Total","T","Number","NR",,
+2014,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",10,"d"
+2018,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",22,"d"
+2019,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",16,"d"
+2020,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",13,"d"
+2021,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",15,"d"
+2022,"SE","Sweden","Intimate partner homicide","IPH","Female","F","Number","NR",10,"d"
+2014,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",11,"d"
+2018,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",26,"d"
+2019,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",18,"d"
+2020,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",17,"d"
+2021,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",19,"d"
+2022,"SE","Sweden","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2014,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"SE","Sweden","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"SE","Sweden","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",25,"d"
+2015,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",29,"d"
+2016,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",29,"d"
+2017,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",27,"d"
+2018,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",33,"d"
+2019,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",25,"d"
+2020,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",25,"d"
+2021,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",24,"d"
+2022,"SE","Sweden","Any homicide","ANY_H","Female","F","Number","NR",23,"d"
+2014,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",87,"d"
+2015,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",112,"d"
+2016,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",106,"d"
+2017,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",113,"d"
+2018,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",108,"d"
+2019,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",111,"d"
+2020,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",124,"d"
+2021,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",113,"d"
+2022,"SE","Sweden","Any homicide","ANY_H","Total","T","Number","NR",116,"d"
+2014,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2015,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",4,"d"
+2016,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",4,"d"
+2017,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",6,"d"
+2018,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",2,"d"
+2019,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",4,"d"
+2020,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",9,"d"
+2021,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",3,"d"
+2022,"SI","Slovenia","Intimate partner homicide","IPH","Female","F","Number","NR",7,"d"
+2014,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",9,"d"
+2015,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",6,"d"
+2016,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2017,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",8,"d"
+2018,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",4,"d"
+2019,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",5,"d"
+2020,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2021,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",4,"d"
+2022,"SI","Slovenia","Intimate partner homicide","IPH","Total","T","Number","NR",10,"d"
+2014,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",7,"d"
+2015,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",11,"d"
+2016,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",8,"d"
+2017,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",13,"d"
+2018,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",16,"d"
+2019,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",6,"d"
+2020,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",16,"d"
+2021,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",6,"d"
+2022,"SI","Slovenia","Domestic homicide","DH","Female","F","Number","NR",10,"d"
+2014,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",13,"d"
+2015,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",23,"d"
+2016,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",12,"d"
+2017,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",21,"d"
+2018,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",21,"d"
+2019,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",13,"d"
+2020,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",22,"d"
+2021,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",15,"d"
+2022,"SI","Slovenia","Domestic homicide","DH","Total","T","Number","NR",16,"d"
+2014,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",13,"d"
+2015,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",22,"d"
+2016,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",13,"d"
+2017,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",17,"d"
+2018,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",22,"d"
+2019,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",11,"d"
+2020,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",20,"d"
+2021,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",11,"d"
+2022,"SI","Slovenia","Any homicide","ANY_H","Female","F","Number","NR",27,"d"
+2014,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",45,"d"
+2015,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",68,"d"
+2016,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",41,"d"
+2017,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",46,"d"
+2018,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",56,"d"
+2019,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",33,"d"
+2020,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",53,"d"
+2021,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",46,"d"
+2022,"SI","Slovenia","Any homicide","ANY_H","Total","T","Number","NR",103,"d"
+2014,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2015,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2016,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2017,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2018,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2019,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2020,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2021,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2022,"SK","Slovakia","Intimate partner homicide","IPH","Female","F","Number","NR",,
+2014,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2015,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2016,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2017,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2018,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2019,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2020,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2021,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2022,"SK","Slovakia","Intimate partner homicide","IPH","Total","T","Number","NR",,
+2014,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2015,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2016,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2017,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2018,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2019,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2020,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2021,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2022,"SK","Slovakia","Domestic homicide","DH","Female","F","Number","NR",,
+2014,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2015,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2016,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2017,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2018,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2019,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2020,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2021,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2022,"SK","Slovakia","Domestic homicide","DH","Total","T","Number","NR",,
+2014,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2015,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2016,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2017,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2018,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2019,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2020,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2021,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2022,"SK","Slovakia","Any homicide","ANY_H","Female","F","Number","NR",,
+2014,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2015,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2016,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2017,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2018,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2019,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2020,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2021,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,
+2022,"SK","Slovakia","Any homicide","ANY_H","Total","T","Number","NR",,

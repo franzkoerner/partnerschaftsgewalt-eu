@@ -1,0 +1,1240 @@
+---
+title: "Ländervergleichende Analyse der Diskrepanzen im Anzeigeverhalten von Partnerschaftsgewalt in EU-Staaten"
+author: "Franz Körner"
+date: 2026-02-28
+format:
+  html:
+    toc: true
+    code-fold: true
+  pdf:
+    pdf-engine: xelatex
+    echo: false
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},breaklines,breakanywhere}
+    toc: true
+    toc-depth: 3
+lang: de
+csl: chicago-notes-bibliography-access-dates.csl
+bibliography: references.bib
+---
+
+\newpage
+
+# Einleitung
+
+Verübte Gewalt an Frauen, vor allem jene im privaten Kontext, stellt eines der zentralen Probleme dar, mit denen sich Gesellschaften im 21. Jahrhundert beschäftigen. Die Emanzipation der Frau, weg von einem patriarchal geprägten Rollenbild der Familie oder der Beziehung, schaffte neue moralische Kontexte, die es auch gilt in der Strafverfolgung und -auffassung umzusetzen. Aufgrund der heterogenen Interpretationen und Entwicklungen in verschiedensten Kulturen und Ländern auf diesem Gebiet, ist es schwer, ein einheitliches Fundament zu legen, welches homogene Lösungen schafft, dieses Problem zu beheben. Anhaltende Debatten bemängeln die Art und Weise wie Staaten mit der Aufarbeitung jeglicher Vorfälle auf diesem Gebiet umgehen. Aufgrund der unterschiedlichen und teilweise stark mangelhaften strafrechtlichen Würdigung und Aufklärung von intimer Partnerschaftsgewalt (IPV) ist es schwer, tatsächliche Diskrepanzen gesellschaftlicher Normen auszumachen.
+
+Dunkelfelder in Bezug auf nicht erfasste strafrechtlich relevante Vorfälle variieren von Staat zu Staat, basierend darauf, wie Staaten mit dieser Thematik umgehen. Diese Arbeit versucht deshalb diese potenzielle Lücke zwischen erfassten polizeilichen Vorfällen und tatsächlich erfahrener Partnerschaftsgewalt durch Gewaltprävalenzumfragen aufzuzeigen und zu analysieren, welche EU-Staaten eine potenziell höhere Dunkelziffer aufweisen als andere und was die Gründe dafür sein könnten.
+
+Im Folgenden werden die Daten vorgestellt, welche für diese Arbeit als Basis dienten und jene Konzepte, die zur Einordnung der Erkenntnisse herangezogen werden. Danach werden die verwendeten Datensätze visualisiert und durch eine Analyse zusammengeführt.
+
+# Hintergrund & Konzepte
+
+Das Ausmaß der intimen Partnerschaftsgewalt kann im wissenschaftlichen Kontext sowohl durch das Hell- als auch durch das Dunkelfeld abgebildet werden, wobei sich Hellfeldanalysen auf polizeiliche Gewaltstatistiken berufen, welche jedoch durch ihre fundamentale Beschaffenheit nur einen Teil der tatsächlichen Vorfälle abdecken, da viele Vorfälle größtenteils gar nicht erst aufgenommen werden. Auf der anderen Seite führen Institutionen wie EIGE (European Institute for Gender Equality) Prävalenzumfragen durch, um Dunkelfelder auf diesem Gebiet aufzudecken, welche als bestmögliche Annäherung an das tatsächliche Ausmaß der Probleme angesehen werden können [Vgl. @gracia_police_2025, S. 60].
+
+Die Unterschiede der Prävalenz intimer Partnerschaftsgewalt im Ländervergleich lassen sich durch verschiedenste Faktoren erklären, wobei vor allem die ökonomische Selbstbestimmung, die Stärkung der Eigentumsrechte von Frauen und der Wohlstand eines Landes, gemessen durch das BIP pro Kopf negativ mit der Gewalterfahrungshäufigkeit korrelieren [Vgl. @heise_cross-national_2015, S. 332, 336]. Länder, in denen die Akzeptanz physischer Gewalt durch vorherrschende Normen eher gerechtfertigt wird als in anderen, weisen andererseits eine höhere Gewaltprävalenz auf [Vgl. @heise_cross-national_2015, S. 337].
+
+Diese Annahme lässt vermuten, dass vor allem Länder, welche in Bezug auf die Gleichberechtigung der Geschlechter einen egalitären Ansatz verfolgen und in denen gesellschaftliche Aufklärung und Normen auf einem hohen Niveau liegen mit eine der geringsten Umfrageprävalenzen aufweisen müssten.
+
+Die Nordischen Länder, zu welchen beispielsweise auch Finnland gehört, gelten in diesem Kontext als die fortschrittlichsten Länder der Welt [Vgl. @gracia_intimate_2016, S. 27]. Dennoch weisen diese Länder eine überdurchschnittlich hohe Partnerschaftsgewaltprävalenz auf, obwohl die bereits weiter oben erwähnte ökonomische Selbstbestimmung oder andere Faktoren einem besonders progressiven Standard entsprechen. Es darf jedoch nicht zwangsweise angenommen werden, dass die Gewaltprävalenz relativ gesehen zu anderen Ländern hoch ist, obwohl es eine Gleichberechtigung der Geschlechter gibt, sondern, dass eine potenzielle Informationsverzerrung vorliegt, da Frauen in diesen Gesellschaften durch egalitärere Normenkulturen sich eher dazu bereit sehen über ihre Viktimisierung zu sprechen und diese überhaupt erst als solche wahrzunehmen [Vgl. @gracia_intimate_2016, S. 29].
+
+# Daten und Methodik
+
+Für die Analyse wurden Datensätze aus verschiedenen Quellen verwendet. Die Hellfeldzahlen und die Gewaltprävalenzumfrage wurden von der Datenbank des European Institute for Gender Equality (EIGE) abgerufen, wobei folgende Datensätze verwendet wurden:
+
+-   "Annual number of \[female and total\] victims of \[intimate partner/ domestic/ any\] \[femicide/homicide\], as recorded by the police" @fem_hom_EIGE
+-   "Annual number of \[female and total\] victims of \[intimate partner/ domestic/ any\] rape, as recorded by the police" @rape_EIGE
+-   "Annual number of \[female and total\] victims of \[intimate partner/ domestic/ any\] violence, as recorded by the police" @violence_EIGE
+-   "Annual number of \[female and total\] victims of \[intimate partner/ domestic/ any\] sexual violence, as recorded by the police" @sex_violence_EIGE
+
+Des Weiteren wurden die WAVE Network Country Reports aus den Jahren 2021 und 2025 genutzt, um eventuelle Lücken im Bereich der Betreuung und Hilfe von Frauen in Not zu analysieren:
+
+-   "WAVE Country Report 2021" @wave_-_woman_against_violence_europe_wave_2021
+
+-   "WAVE Country Report 2025" @wave_-_woman_against_violence_europe_wave_2025
+
+Um die gesammelten Daten zusammenzuführen und aufzubereiten, wurde die Statistiksoftware R verwendet (@r_core_team_r_2025). Um die Länder für den Vergleich vorzubereiten und zusammenzuführen, wurden die einheitlichen Länderkürzel verwendet. Die Grafiken wurden mit ggplot2 visualisiert (@wickham_ggplot2_2016), wobei komplexere Anordnungen durch das Paket "patchwork" vorgenommen wurden (@pedersen_patchwork_2025). Die Geoanalyse und das Berechnen von Ländergrenzen wurden mit "sf" ausgeführt (@pebesma_simple_2018).
+
+Die administrativen Ländergrenzen für Flächenkartogramme und die Zahlen der weiblichen Bevölkerung in den EU-Staaten wurden von dem Statistischen Amt der Europäischen Union (@eurostat_gisco_2024, @eurostat_population_2026) bezogen.
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  fig.width = 10,
+  fig.height = 6,
+  warning = FALSE,
+  message = FALSE
+)
+
+library(showtext)
+
+font_add("NewCM10", "/Users/franz/Library/Fonts/NewCM10-Regular.otf")
+font_add("NewCM10-Bold", "/Users/franz/Library/Fonts/NewCM10-Bold.otf")
+
+showtext_auto()
+```
+
+```{r}
+#| output: false
+#| include: false
+#| label: setup-packages
+library(tidyverse)
+library(here)
+library(sf)
+library(patchwork)
+library(scales)
+library(ggrepel)
+```
+
+```{r}
+#| output: false
+#| include: false
+#| label: geo-data
+
+# Import Geo data
+
+sf_use_s2(FALSE)
+
+world_map <- st_read(here("data", "world_map.geojson"))
+
+world_map <- st_set_crs(world_map, 4326)
+
+world_map_cropped <- st_crop(world_map, xmin = -20, ymin = 34, xmax = 45, ymax = 73)
+
+world_map_cropped <- st_transform(world_map_cropped, 3035)
+
+europe_map <- world_map_cropped |>
+  filter(
+    EU_STAT == "T"
+  )
+```
+
+```{r}
+#| include: false
+#| label: data-import
+
+# 1. Administrative Data
+
+# import "Annual number of [female and total] victims of [intimate partner/ domestic/ any] [femicide/homicide], as recorded by the police"
+n_victims_femicidehomicide <- read_csv(here("data", "n_victims_femicidehomicide.csv"))
+
+# import "Annual number of [female and total] victims of [intimate partner/ domestic/ any] violence, as recorded by the police"
+n_victims_violence <- read_csv(here("data", "n_victims_violence.csv"))
+
+# import "Annual number of reported offences of [intimate partner/ domestic/ any] violence against [female and total] victims, as recorded by the police"
+n_reported_offences_violence <- read_csv(here("data", "n_reported_offences_violence.csv"))
+
+# import "Annual number of [female and total] victims of [intimate partner/ domestic/ any] sexual violence, as recorded by the police"
+n_victims_sexual_violence <- read_csv(here("data", "n_victims_sexual_violence.csv"))
+
+# import "Annual number of [female and total] victims of [intimate partner/ domestic/ any] rape, as recorded by the police"
+n_victims_rape <- read_csv(here("data", "n_victims_rape.csv"))
+
+# 2. Survey Data
+
+# import "Proportion (%) of women who have experienced intimate partner violence during their lifetime, by type of violence"
+percent_woman_IPV <- read_csv(here("data", "percent_woman_IPV.csv"))
+
+# 3. WAVE Data
+
+
+# 3.1 - 2020 WAVE REPORT
+
+# manual import data from the Country Report 2021 (Daten from 2020)
+
+# import shelters
+shelters_df_2020 <- tribble(
+  ~country      , ~population , ~women_only_shelters , ~shelters_accessible , ~existing_beds , ~beds_needed , ~beds_missing , ~pct_beds_missing ,
+  "Austria"     ,     8901064 ,                   30 ,                   32 ,            791 ,          890 ,            99 ,                11 ,
+  "Belgium"     ,    11522440 ,                   12 ,                   38 ,           1863 ,         1152 ,             0 ,                 0 ,
+  "Bulgaria"    ,     6951482 ,                   13 ,                   13 ,            128 ,          695 ,           567 ,                82 ,
+  "Croatia"     ,     4058165 ,                   22 ,                   24 ,            301 ,          406 ,           105 ,                26 ,
+  "Cyprus"      ,      888005 ,                    3 ,                    5 ,             47 ,           89 ,            42 ,                47 ,
+  "Czechia"     ,    10693939 ,                    3 ,                   20 ,             90 ,         1069 ,           979 ,                92 ,
+  "Denmark"     ,     5822763 ,                   66 ,                   71 ,            850 ,          582 ,             0 ,                 0 ,
+  "Estonia"     ,     1328976 ,                   16 ,                   16 ,             75 ,          133 ,            58 ,                44 ,
+  "Finland"     ,     5525292 ,                    1 ,                   29 ,            211 ,          553 ,           342 ,                62 ,
+  "France"      ,    67320216 ,                   10 ,                   57 ,           3081 ,         6732 ,          3651 ,                54 ,
+  "Germany"     ,    83166711 ,                  376 ,                  376 ,           6500 ,         8316 ,          1816 ,                21 ,
+  "Greece"      ,    10718565 ,                   24 ,                   24 ,            450 ,         1072 ,           622 ,                58 ,
+  "Hungary"     ,     9769526 ,                    0 ,                   52 ,            348 ,          977 ,           629 ,                64 ,
+  "Ireland"     ,     4964440 ,                   21 ,                   21 ,            139 ,          496 ,           357 ,                72 ,
+  "Italy"       ,    59641488 ,                  272 , NA                   ,           2421 ,         5964 ,          3543 ,                59 ,
+  "Latvia"      ,     1907675 ,                    8 ,                   37 ,            140 ,          191 ,            51 ,                27 ,
+  "Lithuania"   ,     2794090 ,                    0 ,                    0 ,              0 ,          279 ,           279 ,               100 ,
+  "Luxembourg"  ,      626108 ,                   10 ,                   10 ,            216 ,           63 ,             0 ,                 0 ,
+  "Malta"       ,      514564 ,                    4 ,                    6 ,            113 ,           51 ,             0 ,                 0 ,
+  "Netherlands" ,    17407585 ,                   26 ,                   69 ,            800 ,         1741 ,           941 ,                54 ,
+  "Poland"      ,    37958138 ,                    1 ,                   32 ,            633 ,         3796 ,          3163 ,                83 ,
+  "Portugal"    ,    10295909 ,                   35 ,                   35 ,            605 ,         1030 ,           425 ,                41 ,
+  "Romania"     ,    19328838 ,                   70 ,                   93 ,            796 ,         1933 ,          1137 ,                59 ,
+  "Slovakia"    ,     5457873 ,                    8 , NA                   ,            214 ,          546 ,           332 ,                61 ,
+  "Slovenia"    ,     2095861 ,                   31 ,                   34 ,            510 ,          210 ,             0 ,                 0 ,
+  "Spain"       ,    47332614 ,                  243 , NA                   ,           2583 ,         4733 ,          2150 ,                45 ,
+  "Sweden"      ,    10327589 , NA                   ,                  213 ,           1653 ,         1033 ,             0 ,                 0
+)
+
+country_id <- europe_map |>
+  select(
+    CNTR_ID,
+    NAME_ENGL,
+    geometry
+  )
+
+shelters_df_2020_id <- shelters_df_2020 |>
+  left_join(
+    country_id,
+    by = c("country" = "NAME_ENGL")
+  ) |>
+  st_as_sf()
+
+# import helplines
+helplines_df_2020 <- tribble(
+  ~country      , ~helpline_exists , ~free_of_charge , ~operating_24_7 , ~meets_ic_standards ,
+  "Austria"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Belgium"     , FALSE            , NA              , NA              , FALSE               ,
+  "Bulgaria"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Croatia"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Cyprus"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Czechia"     , FALSE            , NA              , NA              , FALSE               ,
+  "Denmark"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Estonia"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Finland"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "France"      , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Germany"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Greece"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Hungary"     , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Ireland"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Italy"       , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Latvia"      , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Lithuania"   , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Luxembourg"  , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Malta"       , FALSE            , NA              , NA              , FALSE               ,
+  "Netherlands" , FALSE            , NA              , NA              , FALSE               ,
+  "Poland"      , TRUE             , FALSE           , TRUE            , FALSE               ,
+  "Portugal"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Romania"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Slovakia"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Slovenia"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Spain"       , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Sweden"      , TRUE             , TRUE            , TRUE            , TRUE
+)
+
+helplines_df_2020_id <- helplines_df_2020 |>
+  left_join(
+    country_id,
+    by = c("country" = "NAME_ENGL")
+  ) |>
+  st_as_sf()
+
+
+# 3.2 - 2025 WAVE REPORT
+
+# manual import data from the Country Report 2025 (Daten from 2024)
+
+# import shelters
+shelters_df_2024 <- tribble(
+  ~country      , ~population , ~women_only_shelters , ~shelters_accessible , ~existing_beds , ~beds_needed , ~beds_missing , ~pct_beds_missing ,
+  "Austria"     ,     9158750 ,                   32 ,                   32 ,            505 ,          916 ,           411 ,                45 ,
+  "Belgium"     ,    11817096 ,                   27 ,                   44 ,           1847 ,         1181 ,             0 ,                 0 ,
+  "Bulgaria"    ,     6445481 ,                   13 ,                   13 ,            150 ,          645 ,           495 ,                77 ,
+  "Croatia"     ,     3861967 ,                   11 ,                   26 ,            402 ,          386 ,             0 ,                 0 ,
+  "Cyprus"      ,      966365 ,                    4 ,                    5 ,             79 ,           97 ,            18 ,                18 ,
+  "Czechia"     ,    10900555 ,                    7 , NA                   ,            200 ,         1090 ,           890 ,                82 ,
+  "Denmark"     ,     5961249 ,                   79 ,                   95 ,            966 ,          596 ,             0 ,                 0 ,
+  "Estonia"     ,     1374687 ,                   19 ,                   19 ,            170 ,          137 ,             0 ,                 0 ,
+  "Finland"     ,     5603851 ,                    2 ,                   28 ,            228 ,          560 ,           332 ,                59 ,
+  "France"      ,    68467362 ,                   52 ,                  250 ,          11000 ,         6847 , NA            ,                 0 ,
+  "Germany"     ,    83456045 ,                  380 ,                  380 ,           2720 ,         8346 ,          5626 ,                67 ,
+  "Greece"      ,    10400720 ,                   20 , NA                   ,            400 ,         1040 ,           640 ,                62 ,
+  "Hungary"     ,     9584627 ,                    4 ,                   63 ,            460 ,          958 , NA            ,                52 ,
+  "Ireland"     ,     5351681 ,                   20 ,                   20 ,            159 ,          535 ,           376 ,                70 ,
+  "Italy"       ,    58971230 ,                  464 , NA                   ,           3200 ,         5897 ,          2697 ,                46 ,
+  "Latvia"      ,     1871882 ,                   17 , NA                   , NA             ,          187 , NA            , NA                ,
+  "Lithuania"   ,     2885891 ,                    2 , NA                   ,             28 ,          289 ,           261 ,                90 ,
+  "Luxembourg"  ,      672050 ,                    7 ,                    7 ,            196 ,            7 ,             0 ,                 0 ,
+  "Malta"       ,      563443 ,                    3 ,                    7 ,             90 ,           56 ,             0 ,                 0 ,
+  "Netherlands" ,    17942942 ,                   20 , NA                   ,            986 ,         1794 ,           808 ,                45 ,
+  "Poland"      ,    36620970 ,                    2 ,                   40 ,            605 ,         3662 ,          3057 ,                83 ,
+  "Portugal"    ,    10639726 ,                   62 ,                   62 ,           1024 ,         1064 ,            40 ,                 4 ,
+  "Romania"     ,    19067576 ,                  144 ,                  144 ,           1260 ,         1907 ,           647 ,                34 ,
+  "Slovakia"    ,     5424687 ,                   10 , NA                   ,            273 ,          542 ,           269 ,                50 ,
+  "Slovenia"    ,     2118697 ,                   29 ,                   32 ,            473 ,          212 ,             0 ,                 0 ,
+  "Spain"       ,    48619695 ,                  307 , NA                   ,           3810 ,         4862 ,          1052 ,                22 ,
+  "Sweden"      ,    10551707 , NA                   ,                  257 ,           2219 ,         1055 ,             0 ,                 0
+)
+
+shelters_df_2024_id <- shelters_df_2024 |>
+  left_join(
+    country_id,
+    by = c("country" = "NAME_ENGL")
+  ) |>
+  st_as_sf()
+
+# import helplines
+helplines_df_2024 <- tribble(
+  ~country      , ~helpline_exists , ~free_of_charge , ~operating_24_7 , ~meets_ic_standards ,
+  "Austria"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Belgium"     , FALSE            , NA              , NA              , FALSE               ,
+  "Bulgaria"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Croatia"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Cyprus"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Czechia"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Denmark"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Estonia"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Finland"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "France"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Germany"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Greece"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Hungary"     , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Ireland"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Italy"       , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Latvia"      , FALSE            , NA              , NA              , FALSE               ,
+  "Lithuania"   , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Luxembourg"  , TRUE             , TRUE            , FALSE           , FALSE               ,
+  "Malta"       , FALSE            , NA              , NA              , FALSE               ,
+  "Netherlands" , FALSE            , NA              , NA              , FALSE               ,
+  "Poland"      , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Portugal"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Romania"     , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Slovakia"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Slovenia"    , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Spain"       , TRUE             , TRUE            , TRUE            , TRUE                ,
+  "Sweden"      , TRUE             , TRUE            , TRUE            , TRUE
+)
+
+helplines_df_2024_id <- helplines_df_2024 |>
+  left_join(
+    country_id,
+    by = c("country" = "NAME_ENGL")
+  ) |>
+  st_as_sf()
+
+
+# 4. EUROSTAT Data
+
+# import the population data from 2020
+female_population_data <- read_csv(here("data", "population_data.csv"))
+
+female_population_data <- female_population_data |>
+  select(
+    geo,
+    OBS_VALUE
+  ) |>
+  rename(
+    "female_population_2021" = "OBS_VALUE"
+  )
+```
+
+```{r}
+#| include: false
+#| label: data-merging
+
+# connect the data
+
+# clean the dataframes
+europe_map <- europe_map |>
+    select(
+        -CNTR_NAME,
+        -NAME_FREN,
+        -ISO3_CODE,
+        -SVRG_UN,
+        -CAPT,
+        -EU_STAT,
+        -EFTA_STAT,
+        -CC_STAT
+    )
+
+# join the annual number of victims of homicides/femicides
+# (Intimate Partner Homicide)
+eurostat_map <- europe_map |>
+  left_join(
+    n_victims_femicidehomicide |>
+      filter(
+        `_type_vio` == "IPH",
+        sex_vic == "Female",
+        time == 2021
+      ),
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  select(
+    -time,
+    -geo,
+    type_vio,
+    -`_type_vio`,
+    -type_vio,
+    -sex_vic,
+    -`_sex_vic`,
+    -unit,
+    -`_unit`,
+    -`_flag`
+  ) |>
+  rename(
+    "n_v_fem_hom" = "value"
+  )
+
+# join the annual number of victims of violence
+# (Intimate Partner Violence)
+eurostat_map <- eurostat_map |>
+  left_join(
+    n_victims_violence |>
+      filter(
+        `_type_vio` == "IPV",
+        sex_vic == "Female",
+        time == 2021
+      ),
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  select(
+    -time,
+    -geo,
+    type_vio,
+    -`_type_vio`,
+    -type_vio,
+    -sex_vic,
+    -`_sex_vic`,
+    -unit,
+    -`_unit`,
+    -`_flag`
+  ) |>
+  rename(
+    "n_v_violence" = "value"
+  )
+
+# join the annual number of victims of sexual violence
+# (Intimate Partner Violence)
+eurostat_map <- eurostat_map |>
+  left_join(
+    n_victims_sexual_violence |>
+      filter(
+        `_type_vio` == "IPV",
+        sex_vic == "Female",
+        time == 2021
+      ),
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  select(
+    -time,
+    -geo,
+    type_vio,
+    -`_type_vio`,
+    -type_vio,
+    -sex_vic,
+    -`_sex_vic`,
+    -unit,
+    -`_unit`,
+    -`_flag`
+  ) |>
+  rename(
+    "n_v_sexual_violence" = "value"
+  )
+
+# join the percent of woman experienced violence
+# (Intimate Partner Violence)
+eurostat_map <- eurostat_map |>
+  left_join(
+    percent_woman_IPV,
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  select(
+    -time,
+    -geo,
+    -unit,
+    -`_unit`,
+    -violence,
+    -`_violence`,
+    -`_flag`
+  ) |>
+  rename(
+    "survey_percent_violence" = "value"
+  )
+
+# join the annual number of victims of rape
+# (Intimate Partner Rape)
+eurostat_map <- eurostat_map |>
+  left_join(
+    n_victims_rape |>
+      filter(
+        `_type_vio` == "IPR",
+        sex_vic == "Female",
+        time == 2021
+      ),
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  select(
+    -time,
+    -geo,
+    type_vio,
+    -`_type_vio`,
+    -type_vio,
+    -sex_vic,
+    -`_sex_vic`,
+    -unit,
+    -`_unit`,
+    -`_flag`
+  ) |>
+  rename(
+    "n_v_rape" = "value"
+  )
+
+# join the number of female inhabitants in the respective country
+
+eurostat_map <- eurostat_map |>
+  left_join(
+    female_population_data,
+    by = c("CNTR_ID" = "geo")
+  )
+```
+
+# Dimensionen der Gewalt
+
+Die absoluten Fallzahlen im direkten Ländervergleich reichen für eine länderübergreifende Analyse nicht aus. Die folgend visualisierten Grafiken versuchen, die absoluten Zahlen den relativen Raten pro einhunderttausend Einwohnerinnen gegenüberzustellen.
+
+## Femizide und Partnerschaftstötungen
+
+In der folgenden Grafik auf Grundlage des Datensatzes (@fem_hom_EIGE) ist die Rate an Femiziden und Partnerschaftstötungen in europäischen Ländern visualisiert.
+
+```{r}
+#| label: map-femicide-homicide
+#| fig-cap: "Auf der linken Seite sind im Flächenkartogramm die absoluten Zahlen der Femizide und Partnerschaftstötungen im Jahre 2020 zu sehen. Um die Vergleichbarkeit zu gewährleisten wurde diese absolute Anzahl durch die Anzahl der Taten pro einhunderttausen Einwohnerinnen normiert, was auf der rechten Seite zu erkennen ist."
+
+map_n_v_fem_hom <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = n_v_fem_hom
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "mako",
+    direction = -1,
+    name = "Absolut (pro Land)"
+  ) +
+  theme_void()
+
+eurostat_map <- eurostat_map |>
+  mutate(
+    femicidehomicide_rate = (n_v_fem_hom / female_population_2021) * 100000
+  )
+
+map_femicidehomicide_rate <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = femicidehomicide_rate
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "rocket",
+    direction = -1,
+    name = "Relativ (pro 100.000 weibl. Einw.)"
+  ) +
+  theme_void()
+
+map_n_v_fem_hom + map_femicidehomicide_rate &
+  plot_annotation(
+    title = "Femizide/Tötungsdelikte 2020",
+    subtitle = "Absolute Zahlen im Vergleich zur Rate pro 100.000 weiblicher Einwohnerinnen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+Die Betrachtung der relativen Zahlen verschiebt das Bild, welches die absoluten Zahlen darstellen. Erkennbar ist, dass Litauen beispielsweise eine besonders hohe Rate an Femiziden/Partnerschaftstötungen von 0,73 pro einhunderttausend Einwohnerinnen aufweist. Dies könnte ein Hinweis auf strukturelle gesellschaftliche Probleme sein.
+
+## Physische Partnerschaftsgewalt
+
+Neben dem gleichen Vorgehen der Anwendung von relativen Raten ( @violence_EIGE ) wurde hierbei die Gewaltprävalenzumfrage @european_institute_for_gender_equality_eige_proportion_2021 aus dem Jahre 2021 hinzugezogen, welche analysiert, wie viel Prozent der Frauen in ihrem Leben schon einmal intime Partnerschaftsgewalt erfahren haben.
+
+```{r}
+#| label: map-violence
+#| fig-cap: "Oben links: Die polizeilich aufgenommene absolute Anzahl an Fällen aus dem Jahre 2020, in denen Frauen intime Partnerschaftsgewalt gemeldet haben. Oben rechts: Die relative Anzahl pro einhunderttausend Einwohnerinnen. Unten: Die Gewaltprävalenzumfrage, welche das Dunkelfeld näherungsweise beleuchtet."
+
+map_n_v_violence <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = n_v_violence
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "mako",
+    direction = -1,
+    name = "Absolut (pro Land)"
+  ) +
+  theme_void()
+
+eurostat_map <- eurostat_map |>
+  mutate(
+    violence_rate = (n_v_violence / female_population_2021) * 100000
+  )
+
+map_violence_rate <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = violence_rate
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "rocket",
+    direction = -1,
+    name = "Relativ (pro 100.000 weibl. Einw.)"
+  ) +
+  theme_void()
+
+map_n_v_violence + map_violence_rate &
+  plot_annotation(
+    title = "Gewalt 2020",
+    subtitle = "Absolute Zahlen im Vergleich zur Rate pro 100.000 weiblicher Einwohnerinnen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+
+map_violence_percent <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = survey_percent_violence
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "rocket",
+    direction = -1,
+    name = "Anteil der Frauen (%)"
+  ) +
+  theme_void()
+
+map_violence_percent &
+  plot_annotation(
+    title = "Gewaltprävalenz 2021",
+    subtitle = "Prozentsatz jener Frauen, welche in ihrem Leben bereits \n intime Partnerschaftsgewalt erlebt haben."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+```{r}
+#| label: map-sexual-violence
+#| fig-show: 'hide'
+
+map_n_v_sexual_violence <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = n_v_sexual_violence
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "mako",
+    direction = -1,
+    name = "Absolut (pro Land)"
+  ) +
+  theme_void()
+
+eurostat_map <- eurostat_map |>
+  mutate(
+    sexual_violence_rate = (n_v_sexual_violence / female_population_2021) * 100000
+  )
+
+map_sexual_violence_rate <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = sexual_violence_rate
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "rocket",
+    direction = -1,
+    name = "Relativ (pro 100.000 weibl. Einw.)"
+  ) +
+  theme_void()
+
+map_n_v_sexual_violence + map_sexual_violence_rate &
+  plot_annotation(
+    title = "Sexuelle Gewalt 2020",
+    subtitle = "Absolute Zahlen im Vergleich zur Rate pro 100.000 weiblicher Einwohnerinnen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+```{r}
+#| label: map-rape
+#| fig-show: 'hide'
+
+map_n_v_rape <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = n_v_rape
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "mako",
+    direction = -1,
+    name = "Absolut (pro Land)"
+  ) +
+  theme_void()
+
+eurostat_map <- eurostat_map |>
+  mutate(
+    rape_rate = (n_v_rape / female_population_2021) * 100000
+  )
+
+map_rape_rate <- ggplot() +
+  geom_sf(
+    data = eurostat_map,
+    aes(
+      fill = rape_rate
+    ),
+    color = "white",
+    size = 0.1
+  )+
+  scale_fill_viridis_c(
+    option = "rocket",
+    direction = -1,
+    name = "Relativ (pro 100.000 weibl. Einw.)"
+  ) +
+  theme_void()
+
+map_n_v_rape + map_rape_rate +
+  plot_annotation(
+    title = "Vergewaltigungen 2020",
+    subtitle = "Absolute Zahlen im Vergleich zur Rate pro 100.000 weiblicher Einwohnerinnen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+Es wird ersichtlich, dass, wie bereits weiter oben erwähnt, vor allem die Nordischen Länder eine hohe Rate an Gewalt verzeichnen. Dies unterstreicht das früher erwähnte Konzept des "Nordischen Paradoxon". Die Lücke zwischen tatsächlicher Auffassung von Gewalt und das Anzeigen von Gewalttaten bei der Polizei wird hierbei deutlich.
+
+# Rolle der Hilfeinfrastruktur
+
+Um intime Partnerschaftsgewalt zu verhindern, stehen diverse Instrumente zu Verfügung, damit Frauen in Extremsituationen Hilfe in Anspruch nehmen können. Die folgenden Grafiken versuchen eventuelle Unterschiede in den Ansätzen der verschiedenen Länder aufzuzeigen.
+
+## Beratungsstellen
+
+Hilfetelefone stellen eine Möglichkeit für betroffene Personen dar, sich in akuten Situationen Beistand und Beratung geben zu lassen. Die folgende Grafik visualisiert, ob EU-Staaten den Standards der Istanbul-Konvention (IK) entsprechen. Dabei wird gefordert, dass die Hotline rund um die Uhr erreichbar und kostenlos ist. (@wave_-_woman_against_violence_europe_wave_2021, @wave_-_woman_against_violence_europe_wave_2025)
+
+```{r}
+#| label: map-helplines
+#| fig-cap: "Entwicklung der Einhaltung der Standards der  Istanbul Konvention in Bezug auf Hilfehotlines."
+
+map_helplines_2020 <- ggplot()+
+  geom_sf(
+    data = helplines_df_2020_id,
+    aes(
+      fill = meets_ic_standards
+    )
+  ) +
+  labs(
+    title = "Hilfstelefone 2020"
+  ) +
+  scale_fill_manual(
+    values = c(
+      "TRUE" = "#009933",
+      "FALSE" = "#ff0000" 
+    ),
+    na.value = "#e6e6e6",
+    name = "Entspricht IC Standards",
+    labels = c(
+      "TRUE" = "JA",
+      "FALSE" = "NEIN"
+    )
+  ) +
+  theme_void()
+
+map_helplines_2024 <- ggplot()+
+  geom_sf(
+    data = helplines_df_2024_id,
+    aes(
+      fill = meets_ic_standards
+    )
+  ) +
+  labs(
+    title = "Hilfstelefone 2024"
+  ) +
+  scale_fill_manual(
+    values = c(
+      "TRUE" = "#009933",
+      "FALSE" = "#ff0000" 
+    ),
+    na.value = "#e6e6e6",
+    name = "IK Hilfetelefon-Standards erfüllt (24/7, kostenlos)",
+    labels = c(
+      "TRUE" = "JA",
+      "FALSE" = "NEIN"
+    )
+  ) +
+  theme_void()
+
+map_helplines_2020 + map_helplines_2024 +
+  plot_layout(
+    guides = "collect"
+  ) +
+  plot_annotation(
+    title = "Nationale Frauenhotlines",
+    subtitle = "Gruppiert danach, ob sie der Istanbul-Konvention entsprechen. \n (Existenz der Hotline, kostenlos, 24/7 erreichbar)"
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+Der Vergleich zwischen 2020 und 2024 zeigt, dass nun zwar mehr Länder diese Standards erfüllen, es jedoch immer noch Länder gibt, welche die nötige Infrastruktur nicht bereitstellen.
+
+## Kapazitäten der Frauenhäuser
+
+In Extremsituationen brauchen Frauen gesonderten Schutz und Obhut - diese bieten Frauenhäuser. Visualisiert wurde hierbei der Prozentsatz an Betten, die nicht verfügbar sind, aber gebraucht werden. (@wave_-_woman_against_violence_europe_wave_2021, @wave_-_woman_against_violence_europe_wave_2025)
+
+```{r}
+#| label: map-shelter
+#| fig-cap: "Der Vergleich der Prozentsätze von fehlenden Frauenhausbetten in den Jahren 2020 und 2024."
+map_shelters_2020 <- ggplot()+
+  geom_sf(
+    data = shelters_df_2020_id,
+    aes(
+      fill = pct_beds_missing
+    )
+  ) +
+  theme_void()
+
+map_shelters_2024 <- ggplot()+
+  geom_sf(
+    data = shelters_df_2024_id,
+    aes(
+      fill = pct_beds_missing
+    )
+  ) +
+  theme_void()
+
+shared_fill_scale <- scale_fill_viridis_c(
+  option = "rocket",
+  direction = -1,
+  limits = c(0, 100),
+  name = "Fehlende Betten (%)"
+)
+
+map_shelters_2020 <- map_shelters_2020 +
+  labs(
+    title = "Frauenhausplätze 2020"
+  ) +
+  shared_fill_scale
+
+map_shelters_2024 <- map_shelters_2024 +
+  labs(
+    title = "Frauenhausplätze 2024"
+  ) +
+  shared_fill_scale
+
+map_shelters_2020 + map_shelters_2024 +
+  plot_layout(
+    guides = "collect"
+  ) +
+  plot_annotation(
+    title = "Nationale Frauenhausplätze",
+    subtitle = "Fehlende Betten jener Schutzhäuser, welche nur Frauen aufnehmen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+Es ist keine wesentliche Besserung der Bettensituationen im Verlauf der Jahre erkennbar. Während sich die Situation in Ländern wie Deutschland und Österreich verschlechtert hat, haben Länder wie Spanien oder Frankreich geringere Fehlquoten. Litauen stellt sowohl 2020 als auch 2024 keinen einzigen Frauenhausplatz zur Verfügung, was die Annahme der strukturellen Probleme weiter vertieft.
+
+# Zusammenführung von Hell- und Dunkelfeld
+
+Das nachfolgende Streudiagramm verbindet die Polizeistatistik mit der Prävalenzumfrage und der Hilfeinfrastruktur. Es verdeutlicht dabei visuell durch Pfeile die potenzielle Dukelzifferwahrscheinlichkeit jener Länder, welche eine niedrige Gewaltstatistik haben, aber eine hohe Gewaltprävalenz aufweisen, wobei die Länge der Pfeile nicht als numerischer Wert interpretiert werden darf, sondern näherungsweise als Orientierung der Stärke der Dunkelfelder.
+
+Je weiter links auf der x-Achse ein Land liegt, es also eine niedrige Gewaltstatistik aufweist, und desto größer die Gewaltprävalenz durch Umfragen, auf der y-Achse ist, desto länger ist der Pfeil vom abgehenden Punkt im Diagramm. Der Prozentsatz der fehlenden Betten wird durch die Farbe der Form des Landes visualisiert, wobei ein Kreis dafür steht, dass ein Land die IK-Standards im Kontext der Hilfetelefone erfüllt und ein Dreieck für fehlende Standards.
+
+```{r}
+#| label: analysis-join
+#| include: false
+
+# filter for Intimate Partner Violence (Psychological, physical (including threats) or sexual)
+
+IPV_woman <- percent_woman_IPV |>
+  filter(
+    `_violence` == "PSY_PHY_THRT_SX"
+  ) |>
+  select(
+    `_geo`,
+    value
+  ) |>
+  rename(
+    "survey_prevalence" = "value"
+  )
+
+analysis_df <- eurostat_map |>
+  st_drop_geometry() |>
+  select(
+    CNTR_ID,
+    NAME_ENGL,
+    NAME_GERM,
+    femicidehomicide_rate,
+    violence_rate,
+    sexual_violence_rate,
+    rape_rate
+  ) |>
+  left_join(
+    shelters_df_2020_id |>
+      st_drop_geometry() |>
+      select(
+        CNTR_ID,
+        pct_beds_missing
+      ),
+    by = c("CNTR_ID" = "CNTR_ID")
+  ) |>
+  left_join(
+    helplines_df_2020_id |>
+      st_drop_geometry() |>
+      select(
+        CNTR_ID,
+        meets_ic_standards
+      ),
+    by = c("CNTR_ID" = "CNTR_ID")
+  )
+
+analysis_df <- analysis_df |>
+  left_join(
+    IPV_woman,
+    by = c("CNTR_ID" = "_geo")
+  ) |>
+  drop_na(
+    violence_rate,
+    survey_prevalence
+  ) |>
+  mutate(
+    violence_rate_norm = rescale(violence_rate, na.rm = TRUE),
+    survey_prevalence_norm = rescale(survey_prevalence, na.rm = TRUE),
+
+    med_v_r_norm = median(violence_rate_norm, na.rm = TRUE),
+    med_s_p_norm = median(survey_prevalence_norm, na.rm = TRUE),
+
+    unreported_score = case_when(
+      violence_rate_norm < med_v_r_norm ~ (survey_prevalence_norm - med_s_p_norm) + (med_v_r_norm - violence_rate_norm)
+    ),
+
+    arrow_end = violence_rate + (unreported_score * 150)
+  )
+
+```
+
+```{r}
+#| label: map-analysis
+#| echo: false
+#| fig-cap: "Zusammenführung von Hell- und Dunkelfeld intimer Partnerschaftsgewalt unter Berücksichtigung von Hilfeinfrastruktur."
+
+plot_analysis <- ggplot(
+  analysis_df,
+  aes(
+    x = violence_rate,
+    y = survey_prevalence
+  )
+) +
+  labs(
+    x = "polizeiliche Gewaltstatistik (Fälle pro 100.000 weiblicher Personen)",
+    y = "Umfrageprävalenz (%)"
+  )+
+  annotate(
+    "rect",
+    xmin = 0,
+    xmax = median(analysis_df$violence_rate, na.rm = TRUE),
+    ymin = 0,
+    ymax = median(analysis_df$survey_prevalence, na.rm = TRUE),
+    fill = "gray95",
+    alpha = 0.6
+  ) +
+  annotate(
+    "rect",
+    xmin = 0,
+    xmax = median(analysis_df$violence_rate, na.rm = TRUE),
+    ymin = median(analysis_df$survey_prevalence, na.rm = TRUE),
+    ymax = max(analysis_df$survey_prevalence) + (0.05 * max(analysis_df$survey_prevalence)),
+    fill = "aliceblue",
+    alpha = 0.6
+  ) +
+  annotate(
+    "rect",
+    xmin = median(analysis_df$violence_rate, na.rm = TRUE),
+    xmax = max(analysis_df$violence_rate, na.rm = TRUE) + (0.05 * max(analysis_df$violence_rate, na.rm = TRUE)),
+    ymin = 0,
+    ymax = median(analysis_df$survey_prevalence),
+    fill = "aliceblue",
+    alpha = 0.6
+  ) +
+  annotate(
+    "rect",
+    xmin = median(analysis_df$violence_rate, na.rm = TRUE),
+    xmax = max(analysis_df$violence_rate, na.rm = TRUE) + (0.05 * max(analysis_df$violence_rate, na.rm = TRUE)),
+    ymin = median(analysis_df$survey_prevalence),
+    ymax = max(analysis_df$survey_prevalence) + (0.05 * max(analysis_df$survey_prevalence)),
+    fill = "gray85",
+    alpha = 0.6
+  ) +
+  geom_segment(
+    aes(
+      xend = arrow_end,
+      yend = survey_prevalence
+    ),
+    arrow = arrow(
+      length = unit(0.3, "cm"),
+      type = "closed"
+    ),
+    color = "darkgray",
+    linewidth = 1
+  )+
+  geom_point(
+    aes(
+        shape = meets_ic_standards,
+        fill = pct_beds_missing
+      ),
+      color = "black",
+      size = 4
+    ) +
+  geom_text(
+    aes(
+      label = NAME_GERM,
+      vjust = case_when(
+        NAME_GERM %in% c("Tschechien", "Deutschland", "Frankreich", "Litauen") ~ -2,
+        TRUE ~ 2.3
+      ),
+      hjust = case_when(
+        NAME_GERM %in% c("Tschechien", "Lettland") ~ 0.15,
+        NAME_GERM %in% c("Frankreich", "Litauen") ~ 0.6,
+        TRUE ~ 0.5
+      )
+    ),
+    family = "NewCM10"
+  )+
+  scale_shape_manual(
+    values = c(
+      "TRUE" = 21,
+      "FALSE" = 24
+    ),
+    name = "IK Hilfetelefon-Standards erfüllt (24/7, kostenlos)",
+    labels = c(
+      "TRUE" = "JA",
+      "FALSE" = "NEIN"
+    )
+  ) +
+  scale_fill_gradient(
+    low = "chartreuse",
+    high = "red2",
+    name = "Fehlende Betten (%)"
+  )+
+  theme_classic()
+
+plot_analysis +
+  plot_annotation(
+    title = "Diskrepanzen in der polizeilichen Gewaltstatistik",
+    subtitle = "Verzerrung der polizeilichen Gewaltstatistik durch Dunkelzifferaufkommen."
+  ) &
+  theme(
+    text = element_text(family = "NewCM10"),
+    legend.position = "bottom",
+    plot.title = element_text(
+      hjust = 0.5,
+      family = "NewCM10-Bold",
+      size = 17
+    ),
+    plot.subtitle = element_text(
+      hjust = 0.5,
+      size = 17
+    )
+  )
+```
+
+# Fazit
+
+Die Visualisierungen der Situationen haben gezeigt, dass eine reine Analyse der polizeilichen Statistiken nicht ausreicht, um die Probleme der Partnerschaftsgewalt aufzuzeigen. Durch das Hinzunehmen weiterer Quellen, wie zum Beispiel der Hilfeinfrastrukturdaten, ist es jedoch möglich, dieses Problem klarer zu benennnen. Es wurde ersichtlich, dass es zwei Haupttreiber gibt, die die Dunkelzifferwahrscheinlichkeit in den europäischen Ländern beeinflussen:
+
+**Das Nordische Paradoxon:**
+
+Wie weiter oben erwähnt, sind Länder wie Finnland und Schweden führend, wenn es um die Gleichstellung der Geschlechter geht. Diese Annahme ließ vermuten, dass sich dies auch in den Daten widerspiegelt. Jedoch führt die hohe Sensibilisierung der Frauen in diesen Ländern dazu, überschreitende Taten eher als solche wahrzunehmen, wodurch diese ihre Erfahrungen eher in anonymen Umfragen teilen. In den Visualisierungen der Gewaltprävalenzumfrage wurde ersichtlich, dass dieses Phänomen auf Finnland zutrifft.
+
+**Barrieren und fehlende Infrastruktur:**
+
+Länder wie beispielsweise Ungarn oder Tschechien, welche eine weniger ausgeprägte Hilfsinfrastruktur aufweisen, was durch die Pfeile im Streudiagramm sichtbar wurde und dadurch die Annahme einer hohen Dunkelziffer verdeutlicht, zeigen massive systemische Lücken auf. Durch Investitionen auf diesem Gebiet könnte eine bessere Versorgung von hilfsbedürftigen Frauen gewährleistet werden. Litauen erfüllt zwar die IK-Standards in Bezug auf die Hilfstelefonverfügbarkeit, stellt aber keinen einzigen Platz in Frauenhäusern zur Verfügung, was ein massives Defizit in der Prävention von zukünftigen Taten darstellt. Im Gegensatz zu den Nordischen Ländern, welche eine hohe Dunkelziffer durch Sensibilisierung erlangen, ist hier die Barriere durch den Staat der treibende Faktor.
+
+Die Entstehung der Dunkelziffer lässt in diesem Kontext keinen einzelnen Grund zu, sondern basiert auf mehreren Kausalitäten.
+
+Um Frauen in Zukunft besseren Schutz zu bieten, ist es vonnöten, einen vielschichtigen Ansatz zu ergreifen, welcher nicht nur Sensibilisierung beinhaltet, sondern auch die nötige Infrastruktur bietet.
+
+\newpage
+
+# Literaturverzeichnis
+
+::: {#refs}
+:::
+
+\newpage
+\appendix
+
+# Anhang Karten
+
+```{r}
+#| ref.label: !expr c('map-sexual-violence', 'map-rape')
+```
+
+# Anhang Quellcode
+
+## Setup und Geodaten
+
+```{r}
+#| ref.label: !expr c('setup-packages', 'geo-data')
+#| echo: true
+#| eval: false
+```
+
+## Datenimport und Harmonisierung
+
+```{r}
+#| ref.label: !expr c('data-import', 'data-merging')
+#| echo: true
+#| eval: false
+```
+
+## Visualisierung der Statistiken
+
+```{r}
+#| ref.label: !expr c('map-femicide-homicide', 'map-violence', 'map-sexual-violence', 'map-rape')
+#| echo: true
+#| eval: false
+```
+
+## Visualisierung der Hilfeinfrastruktur
+
+```{r}
+#| ref.label: !expr c('map-helplines', 'map-shelter')
+#| echo: true
+#| eval: false
+```
+
+## Analyse
+
+```{r}
+#| ref.label: !expr c('analysis-join')
+#| echo: true
+#| eval: false
+```
+
+## Visualisierung der Analyse
+
+```{r}
+#| ref.label: !expr c('map-analysis')
+#| echo: true
+#| eval: false
+```
+
+\newpage
+
+# Eigenständigkeitserklärung {-}
+
+Hiermit erkläre ich, Franz Körner, dass ich die vorliegende Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt habe. Alle Stellen der Arbeit, die wörtlich oder sinngemäß aus anderen Schriften entnommen wurden, sind als solche kenntlich gemacht. 
+
+Die Arbeit hat in gleicher oder ähnlicher Form noch keiner anderen Prüfungsbehörde vorgelegen.
+
+\vspace{2cm}
+
+Halle (Saale), den 28. Februar 2026
+
+\vspace{1cm}
+
+Franz Körner
+
