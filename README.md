@@ -6,6 +6,10 @@ Die Arbeit vergleicht polizeilich erfasste Fälle von Partnerschaftsgewalt mit d
 
 Die Arbeit als PDF: [Femicide.pdf](Femicide.pdf)
 
+![Hell- und Dunkelfeld intimer Partnerschaftsgewalt](https://franzkoerner.com/projekte/partnerschaftsgewalt/hell-und-dunkelfeld.png)
+
+*Polizeilich erfasste Fälle und Umfrageprävalenz je Land, ergänzt um fehlende Frauenhausplätze und Hilfetelefon-Standards.*
+
 ## Daten
 
 Die Daten liegen im Ordner `data/`:
@@ -20,6 +24,6 @@ Die Angaben zu Frauenhäusern und Hilfetelefonen stammen aus den WAVE Country Re
 
 Benötigt werden R, Quarto, die Schrift New Computer Modern und die Pakete tidyverse, here, sf, patchwork, scales, ggrepel und showtext.
 
-```
+```         
 quarto render Femicide.qmd
 ```
